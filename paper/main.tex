@@ -1,0 +1,259 @@
+% TAIMMA 2027 (Springer CCIS), paper 39, camera-ready version. Springer LNCS format (llncs.cls, splncs04.bst).
+% Every number in this file is copied from the analysis outputs listed in README.md
+% (analysis/, analysis/ext/, analysis/ext2/, analysis/ext3/ and analysis/ext4/ of the experiment folder).
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{url}
+\emergencystretch=1.5em
+\clubpenalty=150
+\widowpenalty=150
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.86}
+% Public repository of the study (hazard table, rules, code, outputs).
+\newcommand{\repourl}{\url{https://github.com/vantg-actuary/neiss-narrative-surveillance}}
+
+\begin{document}
+
+\title{Would Emergency Department Narratives Have Warned of New Pediatric Product Hazards? A 28-Year Retrospective Evaluation}
+\titlerunning{Narrative Surveillance of Pediatric Product Hazards}
+
+\author{Thanh-Minh Nguyen\inst{1} \and
+\mbox{Kien Vu\inst{2}} \and
+\mbox{Gia Van To\inst{3}} \and
+\mbox{Dinh Quan Nguyen\inst{4}} \and
+\mbox{Phat-Dat Nguyen\inst{5}} \and
+\mbox{Kim-Phung Thai\inst{5}}}
+\authorrunning{T.-M. Nguyen et al.}
+\institute{University of Medicine and Pharmacy at Ho Chi Minh City, 217 Hong Bang Street, Ho Chi Minh City, Vietnam\\
+\email{minhdc1712@gmail.com} \and
+Northwestern University, Evanston, IL 60208, USA\\
+\email{understandingbymyself@gmail.com} \and
+Universit\'e Claude Bernard Lyon 1, Lyon, France\\
+\email{vantogia@gmail.com} \and
+Posts and Telecommunications Institute of Technology, 122 Hoang Quoc Viet Street, Hanoi, Vietnam\\
+\email{quannd@ptit.edu.vn} \and
+University of Economics Ho Chi Minh City (UEH), 59C Nguyen Dinh Chieu Street, Ho Chi Minh City, Vietnam\\
+\email{\{datnp,phungthk\}@ueh.edu.vn}}
+
+\maketitle
+
+\begin{abstract}
+When a new product starts injuring children, the first cases reach emergency departments long before anyone names the product. The US National Electronic Injury Surveillance System records each visit as a product code from a fixed list, which has no entry for a new product, and as a short triage note in the words of the family or the nurse. We asked whether watching these notes for words that suddenly become common would reveal new hazards earlier than the codes. We replayed 28 years of notes on patients under 18 (4.5 million visits) month by month, as if the monitor had been running, and scored it against 17 hazards with known recognition dates. Hazards and decision rules were fixed in writing before the main runs, though after the main workload had been seen. The words flagged 8 of the 17 before their first recall or publication (6 without two doubtful detections), the codes 2; melatonin poisoning in toddlers surfaced five years early. But the signal is buried: the monitor raised about a thousand groups of alerts a year, far more than an analyst could read, and its lead over the codes fell short of the evidence we had required. Ranking with a learned model cut the reading to two alert groups a month (a group can join many terms) while keeping 5 hazards, an exploratory result. No alert was reviewed by a clinician and the monitor was not run prospectively: triage notes carry early signals, not confirmed hazards.
+
+\keywords{Pediatric injury surveillance \and Emergency department narratives \and Product safety \and Ingestion \and Early warning}
+\end{abstract}
+
+\section{Introduction}
+
+A toddler who swallows a parent's melatonin, a child who bites into a laundry detergent pod, an adolescent who falls from a hoverboard: each is first seen by an emergency clinician, and each visit is recorded. In product safety a product is usually named first, by a case series or a recall, and the surveillance data are searched afterwards, as for water-bead injuries in the US National Electronic Injury Surveillance System (NEISS)~\cite{pasman2024}; until then, warnings to families wait, although the cases were recorded all along.
+
+Each NEISS record describes the product twice: a code from a fixed list, in which a new product has no code, and a triage narrative in the words of the family or the nurse. A monitor of words whose frequency rises against their own history needs no list of hazards. Such monitors exist for disease surveillance~\cite{lall2014,walsh2014,burkom2015,nobles2022}, but no study we found replays one on a national product-injury system and scores it against hazards with documented recognition dates.
+
+\paragraph{Who would read the alerts, and what would they do?} We assume the reader is an injury-surveillance analyst (at the US Consumer Product Safety Commission, CPSC, which runs NEISS, or a state programme) working with a pediatric emergency physician or a toxicologist, who reads the narratives of each alert and decides whether to investigate, alert poison centres and clinicians, or warn families; we did not survey analysts.
+
+Because a replayed monitor can be tuned until it finds known hazards, the hazard list, reference dates, detector and decision rules R1 to R4 were fixed in writing before the main runs. We still report every verdict as exploratory, because the main workload was seen before the plan was frozen, and all analyses added later are exploratory by construction. We contribute a 28-year retrospective replay against 17 dated hazards (Sect.~\ref{sec:main}), a clinical breakdown with one true early alert as a reader would have seen it (Sect.~\ref{sec:clin}), and exploratory evidence, with paired tests, on what limits early warning: reading workload, ranking, consolidation, standard detectors and the size of a rise in an existing word (Sects.~\ref{sec:rank}--\ref{sec:power}).
+
+\section{Related Work}
+
+\paragraph{Surveillance of free text and counts.} Chief-complaint monitors compare word frequencies with their baselines~\cite{lall2014,walsh2014,burkom2015}. The closest method, by Nobles et al.~\cite{nobles2022}, finds emerging clusters of learned topics in chief complaints and has public health officials rate them blind; it shows that review workload is the constraint, but targets disease events in one city and does not date alerts against documented events. For count series, the EARS methods~\cite{hutwagner2003} and the cumulative sum (CUSUM)~\cite{page1954} are standard detectors, compared by Fricker et al.~\cite{fricker2008}; we use both as baselines.
+
+\paragraph{Injury narratives and other early signals.} Text methods on injury narratives assign cases to categories defined in advance~\cite{marucci2017,nanda2025}; Omaki et al.~\cite{omaki2023} do so for NEISS falls, so a product without a category cannot appear. Won et al.~\cite{won2024} rank injury keywords in national emergency reports by yearly growth to name emerging issues, without known hazards, lead times or a coded comparator, and studies of reviews and media~\cite{bhat2017,goldberg2020,xiao2024} start from a defined product. For ingestions, poison-centre data are a faster comparator: the National Poison Data System records exposure calls nationally~\cite{gummin2017}, and Law et al.~\cite{law2015} compare anomaly detectors on its call categories; we did not use them. A preprint applying a similar test to consumer-finance complaints finds that alerts coincide with public recognition rather than precede it~\cite{sapkota2026}. None of these studies measures how early narratives flag dated hazards, at what reading cost and against the coded field; that is the evaluation we add.
+
+\section{Data and Clinical Ground Truth}
+
+\paragraph{NEISS narratives.} NEISS records product-related injuries treated in a national probability sample of hospital emergency departments~\cite{frye1994}. From the 28 annual public files for 1997--2024 we kept patients under 18 years: 4{,}511{,}320 cases, median age 8.0 years, 33.9\% under 5 years, 4.0\% admitted or transferred. Narrative fields were joined, upper-cased and split into alphabetic tokens of three or more characters. The units are unigrams and adjacent bigrams occurring in at least five narratives (435{,}702 terms) and, for the baseline, product codes. Cases are counted without survey weights, because the detector is a count test and weights would change its null distribution.
+
+\paragraph{Known hazards and reference dates.} The ground truth is a list of 20 candidate hazards to children, each defined by a regular expression over the narratives. For each, three public sources were queried by machine and every response saved: the CPSC recall database, CPSC documents in the Federal Register, and PubMed titles. The reference date is the earliest relevant document; when two could serve, the earlier was taken, which works against the detectors. Kick scooters (H08, report in 2000~\cite{mmwrscooter2000}) are the development case; inflatable bouncers (H13, first document before the data) and Bumbo infant seats (H16, no document retrieved) are excluded. The other 17 form the confirmatory set (Table~\ref{tab:hazards}). The list, expressions and dates were fixed before any detector ran; no clinician reviewed them.
+
+\begin{table}[t]
+\centering
+\caption{The 17 hazards differ in who is injured and how severely. Cases: unweighted NEISS cases under 18 matching the hazard, 1997--2024; age: median; Adm.: share admitted or transferred (4.0\% over all pediatric cases). Class: I, ingestion or poisoning; F, ride-on or fall; O, other. Src.: reference is a CPSC recall (C) or a PubMed title (P). Lead: first term alert before the reference date (positive) or after it. $\dagger$: product codes also flag before reference; $\ast$: doubtful early detection (Sect.~\ref{sec:main}).}
+\label{tab:hazards}
+\footnotesize\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{llcrrrrlcr}
+\toprule
+ & Hazard & Class & Cases & Age & $<$5 y & Adm. & Ref. & Src. & Lead \\
+ & & & & (y) & (\%) & (\%) & & & (mo) \\
+\midrule
+H12 & Melatonin ingestion & I & 877 & 2.0 & 97.4 & 7.8 & 2019-09 & P & $+60.0$ \\
+H02 & Magnet sets$^\ast$ & I & 399 & 6.0 & 39.8 & 29.1 & 2010-05 & C & $+58.9$ \\
+H18 & Drones & O & 47 & 7.0 & 31.9 & 6.4 & 2019-11 & P & $+33.0$ \\
+H09 & Electric scooters$^{\dagger\ast}$ & F & 1{,}952 & 11.0 & 4.6 & 7.8 & 2004-09 & C & $+32.1$ \\
+H06 & Trampoline parks & F & 5{,}015 & 9.0 & 23.4 & 6.3 & 2016-09 & P & $+30.1$ \\
+H04 & Fidget spinners & O & 110 & 7.0 & 30.0 & 10.9 & 2018-01 & C & $+7.8$ \\
+H03 & Hoverboards$^\dagger$ & F & 4{,}474 & 9.0 & 6.5 & 5.9 & 2016-07 & C & $+6.2$ \\
+H05 & Laundry pods & I & 907 & 2.0 & 89.6 & 10.3 & 2012-10 & P & $+1.6$ \\
+\midrule
+H07 & Wheeled shoes & F & 208 & 10.0 & 2.4 & 5.8 & 2006-05 & P & $-2.0$ \\
+H10 & E-cigarettes, e-liquid & I & 307 & 2.0 & 78.2 & 10.7 & 2014-02 & P & $-6.9$ \\
+H15 & Hand sanitizer & I & 315 & 2.0 & 78.1 & 7.6 & 2007-02 & P & $-12.9$ \\
+H14 & Gel blasters & O & 14 & 9.5 & 21.4 & 0.0 & 2019-06 & P & $-48.7$ \\
+H11 & Cannabis edibles & I & 230 & 3.0 & 76.5 & 48.3 & 2013-07 & P & $-82.0$ \\
+H01 & Water beads & I & 460 & 3.0 & 72.8 & 7.8 & 2012-12 & C & $-90.4$ \\
+H17 & Electric bicycles & F & 594 & 13.0 & 6.4 & 8.9 & 2002-09 & C & $-211.4$ \\
+H19 & Caster boards & F & 21 & 12.0 & 0.0 & 14.3 & 2011-01 & P & no alert \\
+H20 & Inclined sleepers & O & 3 & 0.2 & 100.0 & 0.0 & 2013-01 & C & no alert \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Clinical profile.} Six of the seven ingestion hazards injure toddlers (median age 2 or 3 years); magnet sets injure older children (6.0 years). Cannabis edibles (48.3\% admitted or transferred) and magnet sets (29.1\%) are the most severe; ride-on products injure children of 9 to 13 years.
+
+\section{Methods}
+
+\subsection{Retrospective Replay and Detectors}
+
+A detector is replayed over calendar months, and at month $t$ it sees only cases treated up to $t$. It compares the last $R = 12$ months with the $B = 36$ months before them; $r_u$ and $b_u$ are the cases containing unit $u$ in the two windows, $N_r$ and $N_b$ all cases. The first evaluated month is December 1999 (301 months); until November 2000 the baseline holds 24 to 35 months, as the plan allows.
+
+\paragraph{Term burst detector.} If the rate of $u$ has not changed, the recent count given $r_u + b_u$ is binomial with probability $\pi = N_r / (N_r + N_b)$. The detector computes
+\begin{equation}
+p_u = \Pr\left(X \ge r_u\right), \quad X \sim \mathrm{Binomial}\left(r_u + b_u,\ \pi\right), \qquad
+\widehat{\rho}_u = \frac{r_u / N_r}{(b_u + 0.5) / N_b},
+\end{equation}
+for every term with $r_u \ge 5$ and applies the Benjamini--Hochberg procedure~\cite{bh1995} at $q = 0.05$ across the terms tested that month. Because terms are selected for testing on their recent count, which is also the test statistic, and terms correlate within narratives, $q$ is a nominal threshold, not a guaranteed false discovery rate among alerts; the realised share of false alerts is unknown, since unmatched alerts were not labelled. A term raises an alert when its null hypothesis is rejected, $\widehat{\rho}_u \ge 2$, and its recent cases come from at least three hospitals; the term is then silent for 36 months. Alerts of one month that share a word form one \emph{alert group}, the unit a reader reads. A group can chain many terms; Sect.~\ref{sec:rank} reports how much reading this hides.
+
+\paragraph{Baselines and ablations.} The \emph{product-code detector} applies the same test to product codes. The \emph{naive term ratio} alerts when a term's count in the last 12 months is at least 5 and at least twice that of the previous 12. Three ablations remove bigrams, multiplicity control or the hospital rule; eight variants change one threshold each (window 6 or 24 months, rate ratio 1.5 or 3, minimum count 3 or 10, $q$ 0.01 or 0.10).
+
+\paragraph{Matching and measures.} A term alert counts for a hazard when at least half of the recent cases containing the term match the hazard's expression; a product-code alert counts when the matching cases are at least 25\% of the code's excess over its baseline expectation (floored at one case), a rule generous to codes. An alert is dated at the end of the month whose data it uses. A hazard is \emph{flagged before reference} when its first matching alert precedes the reference date; the \emph{lead} is the difference in months. The \emph{workload} is alert groups per year; it is not a false-alert rate, since unmatched alerts may be real and nobody labelled them.
+
+\paragraph{Decision rules fixed in advance.} (R1)~The monitor is usable if it flags at least half of the hazards 12 or more months early with at most 10 alert groups per year (the \emph{usable limit}); the claim counts against it if fewer than 3 hazards are flagged before reference or the workload exceeds 50 per year (the \emph{counts-against threshold}). (R2)~Terms beat codes if they flag at least 4 more hazards before reference and the exact McNemar (sign) test on discordant hazards~\cite{mcnemar1947} gives $p \le 0.025$ (Bonferroni over R1 and R2); it counts against terms if they flag no more hazards than codes. (R3)~A component (multiplicity control or the hospital rule) earns its place if removing it at least doubles the workload while the full detector loses at most one hazard; it counts against the component if removing it raises the workload by a factor below 1.2. (R4)~The result survives the release delay if a quarter of the hazards are still flagged when alerts are dated on 30 April of the following year; it fails if fewer than 2 are. Between its two outcomes a rule is inconclusive. Proportions carry exact intervals~\cite{clopper1934}.
+
+\subsection{Exploratory Analyses}
+
+Every analysis below was specified in writing after the planned results were known and before it was run, in three rounds; where a result was chosen or a rule written after seeing results, the text says so.
+
+\paragraph{Ranker features and labels.} A reader reads the first $K$ alert groups of each month. Each of the 26{,}479 alert groups (December 1999 to December 2024; 26{,}386 from January 2000) is described by 21 features computable at its month from NEISS alone: ten alert statistics (log rate ratio, $-\log_{10} p$, largest and summed recent cases, baseline cases, terms in the group, share of new terms, months since the term was first seen, hospitals, hospitals per case), nine on the case mix of the recent cases containing the top term, the term with the smallest $p$ (share and entropy of product codes and of diagnoses, share admitted, mean age, share under 5, share male, relative narrative length), and the length and word count of the top term. A group is positive when any of its terms matches a hazard with a documented reference date (the 17 confirmatory hazards, H08 and H13): 309 groups (1.2\%), of which 166 match a confirmatory hazard and 143 only H08 or H13; the 17 hazards account for 187 hazard-group pairs. Unlabelled groups count as negatives (no positive-unlabelled correction), although some may be real unlisted hazards; a ranker trained this way learns to favour groups that resemble the listed hazards and may push other real hazards down.
+
+\paragraph{Models and protocols.} Gradient boosting (GB)~\cite{friedman2001} (scikit-learn histogram version: 200 iterations, learning rate 0.05, depth 3, L2 penalty 1.0, balanced class weights, seed 0) and logistic regression (standardised, $C = 1$, balanced) are fixed. The \emph{forward} protocol trains for each year $Y$ on earlier groups, counting as positive only hazards whose reference date precedes $Y$, and scores $Y$; a model needs 20 past positive groups, first available for 2002, and earlier years keep the $p$-value ranking. The \emph{held-out} estimator leaves one hazard out with two year folds, so it sees future years. Permutation importance~\cite{breiman2001} describes what the ranker uses.
+
+\paragraph{Robustness, group size and tests.} The ranker is refitted without the H08 and H13 groups and with three settings declared in advance (shallow: 100 iterations, learning rate 0.1, depth 2; deep: 400 iterations, depth 6; unweighted). Because an alert group can chain hundreds of terms, two further arms change the unit: (b) a group is labelled positive, and a hazard credited, only through its top term; (c) every group of 50 or more terms is split into single-term units, each with its own features. Both keep the forward protocol and settings. Rankings are compared at $K = 1$, 2 and 5 by the exact sign test on discordant hazards with Holm correction within each family; with $d$ discordant hazards the smallest attainable $p$ is $\min(1, 2 \times 0.5^d)$, so power is low.
+
+\paragraph{Deep text representations.} Narratives are encoded with a frozen sentence transformer (\texttt{sentence-transformers/all-MiniLM-L6-v2} on Hugging Face~\cite{reimers2019,wang2020}). Two features per group, \emph{cohesion} (mean cosine similarity of its cases to their centroid) and \emph{novelty} (distance to earlier cases with the same product code), enter the ranker. Separately, groups are consolidated into \emph{topics} in one pass over time: a group joins the most similar earlier topic when the centroid similarity is at least $\tau \in \{0.5, 0.6, 0.7, 0.8, 0.9\}$ and otherwise opens a topic; only topic-opening groups are read, alone or ranked by the forward score. A latent semantic analysis (LSA) encoder~\cite{deerwester1990} fitted on 1997--1999 narratives only is a hindsight control.
+
+\paragraph{Standard count detectors.} EARS C1, C2 and C3~\cite{hutwagner2003} and a standardised CUSUM~\cite{page1954,fricker2008} run on monthly counts of terms and codes at textbook settings transposed to months (7-month baselines, 2-month guard for C2 and C3, thresholds 3, 3 and 2; CUSUM $k = 0.5$, $h = 4$, 36 months), with the burst detector's eligibility, silence, matching and grouping.
+
+\paragraph{Semi-synthetic power study.} A synthetic hazard is a new term whose monthly cases are Poisson with a mean rising linearly to a plateau (0.5, 1, 2, 5, 10, 20 or 50 cases per month) over a ramp (1, 6, 12, 24 or 36 months): 35 cells, 400 simulations each. A second arm multiplies the rate of existing terms by 1.5, 2, 3 or 5 from a start month, with the real data as a null arm: 200 terms, 20 per decile of frequency among terms with at least 100 cases, 20 start months (3{,}921 pairs), 20 replicates per ratio, with 95\% bootstrap intervals over terms; cases go to hospitals by real volume.
+
+\paragraph{Subgroups and replays.} Within the 7 ingestion hazards, terms are compared with each product-code detector by the sign test (Holm over 18 tests). The planned detector is rerun on each age band (under 5, 5 to 12, 13 to 17 years) and on the 50 of 109 hospitals that report cases in all 28 years (67.7\% of cases).
+
+\section{Results}
+
+\subsection{Planned Comparison}
+\label{sec:main}
+
+The development case confirms the pipeline: kick scooters first alert in December 1999 (\texttt{HIS SCOOTER}) and through the unigram \texttt{SCOOTER} in August 2000, four months before the first report~\cite{mmwrscooter2000}.
+
+\begin{table}[t]
+\centering
+\caption{Terms flag more hazards early than product codes at 86 times the workload; no comparison with the standard detectors is statistically supported (Sect.~\ref{sec:baselines}). Before, 12+: hazards (of 17) whose first matching alert precedes the reference date by any margin and by at least 12 months; lead: median among those flagged before. Brackets: the post-hoc strict code-matching rule, with its own lead.}
+\label{tab:arms}
+\footnotesize\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Detector & Any & Before & 12+ & Lead & Groups \\
+ & time & & & (mo) & per year \\
+\midrule
+\multicolumn{6}{l}{\emph{Planned}} \\
+Term burst detector & 15 & 8 & 5 & 31.1 & 1{,}055.6 \\
+Product-code detector & 4 & 2 & 0 & 7.2 & 12.2 \\
+Naive term ratio & 15 & 10 & 7 & 46.0 & 2{,}002.9 \\
+\quad dated at public release & 15 & 6 & 5 & 23.1 & 1{,}055.6 \\
+\midrule
+\multicolumn{6}{l}{\emph{Exploratory}} \\
+EARS C3, terms & 13 & 5 & 3 & 12.1 & 1{,}406.3 \\
+CUSUM, terms & 13 & 6 & 4 & 24.1 & 1{,}095.1 \\
+EARS C3, product codes & 16 & 11 [3] & 9 [2] & 52.0 [13.1] & 125.8 \\
+CUSUM, product codes & 13 & 7 [4] & 4 [2] & 12.1 [9.6] & 64.2 \\
+Term burst, under-5 cases only & 12 & 6 & 3 & 12.4 & 591.1 \\
+Term burst, union of 3 age bands & 14 & 9 & 6 & 13.1 & 1{,}702.8 \\
+Term burst, 50 stable hospitals & 14 & 9 & 5 & 31.0 & 885.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The term burst detector flags 8 of 17 hazards before their reference date (0.47; 95\% interval 0.23 to 0.72) and 5 a year or more before (0.29; 0.10 to 0.56), with a median lead of 31.1 months (Table~\ref{tab:arms}); product codes flag 2 before reference and none 12 or more months before. Rule R1 counts against the detector: fewer than half of the hazards are flagged a year early, and 1{,}055.6 alert groups per year is 21 times the counts-against threshold. Rule R2 is not met: six hazards are flagged early by terms only and none by codes only, and the sign test gives $p = 0.031$, above the planned 0.025 (R2 needed 7 discordant hazards in one direction); the interval of the difference adjusted for the two main tests is 0.06 to 0.65. Rule R4 is met as written in the plan: dated at public release, the detector flags 6 of 17 (0.35; 0.14 to 0.62). R3 counts against the hospital rule (without it, 8 hazards at 1{,}171.9 groups per year, a workload ratio of 1.11, below the counts-against factor of 1.2) and is inconclusive for multiplicity control (without it, 10 hazards at 1{,}585.3, ratio 1.50); without bigrams the workload falls to 398.4 but only 4 hazards remain. Across the eight threshold variants, 7 to 9 hazards are flagged early at 658.9 to 1{,}311.2 groups per year.
+
+\paragraph{Two doubtful detections.} The alert for magnet sets, on \texttt{MAGNETIC BALL} in June 2005, probably reflects earlier magnetic toys rather than the magnet sets recalled in 2010, and for electric scooters both the alert (December 2001) and the reference recall precede the wave of cases of the late 2010s. Counting both as missed, the detector flags 6 of 17 before reference (0.35; 0.14 to 0.62) and 3 a year early (0.18; 0.04 to 0.43), median lead 19.0 months, and the sign test against codes gives $p = 0.219$; with both hazards removed, 6 of 15 and $p = 0.062$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_hazards.pdf}
+\caption{Whether a hazard can be flagged early depends on when its cases rise relative to its first document. One row per hazard: matching cases per year (grey, scaled to the peak year; total in brackets), reference date (bar), first term and code alerts; open diamonds mark the two doubtful detections. Hazards above the dotted line are flagged before reference.}
+\label{fig:hazards}
+\end{figure}
+
+In Fig.~\ref{fig:hazards}, hoverboards, fidget spinners and laundry pods~\cite{mmwrpods2012} are flagged a few months early, at the foot of a steep wave. For water beads, cannabis edibles and electric bicycles the first document precedes the rise of cases by years (water beads: a 2012 recall, injuries rising after 2020), so no monitor of cases could precede it. Inclined sleepers, gel blasters and caster boards have 3, 14 and 21 matching narratives, too few to judge. Against the first recall or Federal Register document (10 hazards) terms flag 5 and codes 2; against the first PubMed title (16 hazards), 8 and 2.
+
+\subsection{Standard Detectors and the Naive Ratio}
+\label{sec:baselines}
+
+EARS and CUSUM on terms flag 5 or 6 hazards early at 1{,}095.1 to 1{,}406.3 groups per year. At 12 groups per year EARS C3 on terms flags 4 hazards against 2 for the $p$-value ranking, but $p = 0.5$ and none of 24 comparisons survives Holm correction. On product codes, EARS and CUSUM appear to flag 7 to 11 hazards, but a diagnostic run afterwards shows that 26 of the 35 first early matches come from codes whose excess was below one case. Under a strict rule written after the diagnostic and before it was computed (excess of at least one case, hazard cases at least 25\% of it and at least 5), they flag 1 to 4, and the planned code detector keeps 2. The naive ratio flags 10 hazards at almost twice the workload of the burst test: the test buys a lower workload, not more detections.
+
+\subsection{Clinical Subgroups and One Early Alert}
+\label{sec:clin}
+
+For the 7 ingestion and poisoning hazards, terms flag 3 before reference (melatonin, laundry pods, and the doubtful magnet sets; 0.43; 0.10 to 0.82), or 2 without magnet sets (0.29; 0.04 to 0.71), and the planned product-code detector flags none. The pattern is descriptive: the class split was made after the per-hazard results were known ($p = 0.25$, the smallest attainable). The coded field is not blind to these hazards: EARS C3 on codes flags 5 of the 7 early, and under the strict rule EARS C2 and CUSUM on codes flag melatonin early (by 40.0 and 38.0 months); none of 18 within-class comparisons survives Holm correction. Neither ingestion hazard with a high admission share was credibly flagged early: cannabis edibles 82.0 months late, magnet sets only through the doubtful alert. Ride-on and fall hazards: terms 3 of 6, codes 2.
+
+The under-5 monitor flags 6 of 17 at 591.1 groups per year, including the same three ingestion hazards, and the 5-to-12 monitor flags wheeled shoes 52.0 months early (all ages: 2.0 months late); the 13-to-17 band holds one hazard and supports no statement about adolescents. The stable panel of 50 hospitals flags 9 of 17 at 885.4 groups per year, a slightly different set.
+
+\paragraph{What a true early alert looked like.} The first melatonin alert came in August 2014, 60 months before the reference publication. It was a group of 5 terms whose top term was \texttt{HOME RIGHT}, joined through \texttt{HOME} to \texttt{MELATONIN} (21 recent cases against 22 in the baseline, 14 hospitals; median age 3.0 years, 95.2\% under 5). The three earliest, paraphrased, describe 3-year-olds found with an open bottle of melatonin, one diagnosed with poisoning. A reader who opened the group would have seen toddler ingestions; one who saw only its top term would not.
+
+\subsection{Ranking the Alerts}
+\label{sec:rank}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_frontier.pdf}
+\caption{Ranking and consolidation move some early alerts into the few a reader reads, without statistical support. Dashed lines: the R1 limits of 10 and 50 per year. (a) Top 1 to 50 groups per month under each ranking (learned ones: forward protocol); product codes at their own workload. (b) Squares: every topic-opening group read, one point per $\tau$ with at least 7 topics per year; circles: topic-opening groups at $\tau = 0.8$ ranked by the GB score.}
+\label{fig:frontier}
+\end{figure}
+
+With the $p$-value ranking, one alert group per month (12 per year) flags 2 hazards, as many as product codes at 12.2 per year (Fig.~\ref{fig:frontier}a). Trained only on the past, GB flags 5 hazards early at 24 groups per year and 6 at 60 (5 without the doubtful electric scooters), against 3 and 3 for the $p$-value ranking; logistic regression flags 4 and 5. These differences rest on 2 and 3 discordant hazards (fidget spinners and drones; and electric scooters at 60), all favouring GB, with sign-test $p = 0.5$ and 0.25, the smallest attainable; none of 15 comparisons survives Holm correction. Each of the three declared settings flags 5 at 24 and 6 at 60 groups per year; without the H08 and H13 groups the model starts only in 2015 and flags 3 to 5.
+
+\paragraph{Groups are not a fixed amount of reading.} Most groups hold one term, but 123 hold 50 or more (up to 1{,}218), as do 32 of the 166 hazard-matched groups, and the top-ranked groups are often these: reading 12 groups per year means reading 1{,}253.4 terms per year under the $p$-value ranking and 1{,}356.2 under GB, and the groups hold 10{,}403.1 and 7{,}154.7 recent narratives containing their top terms (up to 42{,}794.5 and 40{,}815.1 over all their terms). Review time was not measured. Splitting groups of 50 or more terms changes the picture: GB then flags 4 hazards at 12 units per year (38.3 terms read) and 6 at 24 (79.3 terms; 4 of them a year early; 5 without the doubtful electric scooters), against 2 and 3 for the $p$-value ranking, with $p = 0.5$ and 0.25 and Holm-adjusted $p = 1.0$. Crediting hazards only through the top term lowers both rankings (GB 3, $p$-value ranking 1 at 24 per year). The ten unmatched groups with the highest forward score are mega-groups of generic words (\texttt{TODAY}, \texttt{STATED}; 59 to 1{,}218 terms), a change in writing style. A reader of one GB-ranked group a month from 2002 would have read 276 groups, 83 (30.1\%) matching a listed hazard. The highest-scored unmatched groups of one or two terms name medicines swallowed by toddlers (\texttt{CLONIDINE PILLS} in 2016, \texttt{OVERDOSE NICOTINE} in 2023, \texttt{PILLS GUANFACINE} in 2024) or trampoline falls; whether any was an emerging hazard cannot be told without clinical review.
+
+The forward average precision, 0.330 against 0.154 for the $p$-value ranking, mostly reflects later alerts of hazards already seen; with each hazard held out it is 0.055. The most important features are the months since the term was first seen (permutation importance 0.121) and the number of terms in the group (0.112); the $p$ value ranks eighth.
+
+\paragraph{Deep text representations.} The transformer features do not improve the ranker (forward, the same hazard count at six of seven budgets from $K = 1$ to 50 and one more at $K = 10$; held out, one fewer at each $K$ from 1 to 5). Consolidation helps more: reading only topic-opening groups at $\tau = 0.9$ cuts the workload to 593.2 groups per year and keeps all 8 early detections; at $\tau = 0.8$, 101.0 per year keep 5. The 1997--1999 encoder is worse (856.5 per year for 7), so the advantage may be hindsight. Ranking topic-opening groups at $\tau = 0.8$ by the GB score flags 4 hazards at 11.2 groups per year, against 0 for the $p$-value ranking (Fig.~\ref{fig:frontier}b), but this is the best of 10 combinations, chosen after seeing them, and only 1 hazard is flagged a year early.
+
+\subsection{How Large Must a Hazard Be?}
+\label{sec:power}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_power.pdf}
+\caption{A brand-new word is detected almost as soon as the minimum count allows, but a rise in an existing word often is not. Probability of an alert within 12 months of the start. (a) New term, by plateau and ramp (400 simulations per cell). (b) Existing term whose rate is multiplied, by frequency decile (20 terms each); ratio 1 is the real data.}
+\label{fig:power}
+\end{figure}
+
+A new term with a plateau of 2 cases per month is flagged within a year with probability 1.00 when it reaches the plateau within 12 months and 0.54 when it takes 36; at 5 cases per month or more the probability is at least 0.99 in every cell, which nearly restates the minimum count (Fig.~\ref{fig:power}a). Real hazards mostly alert on words that already existed (\texttt{EDIBLE}, \texttt{SANITIZER}, \texttt{MELATONIN}), and for these detection is a real limit (Fig.~\ref{fig:power}b): over 200 terms, a rate increase of 1.5 is detected within a year with probability 0.17 (95\% interval 0.16 to 0.19), against 0.08 for the real data alone, a doubling with 0.41 (0.38 to 0.43) and a tripling with 0.79 (0.76 to 0.82).
+
+Of the alert groups from 2000, 6.4\% hold only terms never seen in the baseline. Narratives lengthened from 62 to 67 characters on average in 2000--2007 to 105 to 120 from 2020, but across the 25 years the rank correlation between alert groups and mean narrative length is weak ($\rho = 0.26$, $p = 0.22$).
+
+\section{Discussion}
+
+\paragraph{What this means for pediatric injury prevention.} For some hazards, triage notes named new products months to years before the first recall or paper. Melatonin is the clearest case: toddlers who swallowed it were visible five years before the first publication, though this lead is an upper bound (the reference is a PubMed title no clinician checked) and two code detectors also flag it early under the strict rule; the signal existed, but not only in narratives. Beyond it, the ingestion pattern of Sect.~\ref{sec:clin} is exploratory, and neither ingestion hazard with a high admission share was credibly flagged early. Nor are these leads evidence of an advantage over poison-centre surveillance, which we did not study~\cite{gummin2017,law2015}.
+\paragraph{Detection and reading are both limits.} Alerting on the right word is easy only for brand-new words: a doubling of an existing word is detected within a year less than half the time. Reading is the second limit, and groups understate it: 12 groups a year hold over a thousand terms.
+
+\paragraph{Limitations.} The most important checks need clinicians, and we did not do them. Nobody reviewed any alert: workload is not precision, and the about 26{,}000 unmatched groups may be noise, style artefacts or real unlisted hazards; a blinded rating of sampled alerts by pediatric clinicians, as in~\cite{nobles2022}, must come before any claim of usefulness. The hazard list, expressions and reference dates were built without clinical review, from three machine-queried sources that miss poison-centre alerts, CPSC safety alerts and professional-society notices; they need independent clinical verification, the leads are upper bounds of unknown bias, and choosing hazards known in NEISS favours detection. EARS and CUSUM ran only at textbook settings, and the Farrington method and the semantic scan were not run, so the standard-detector comparison is a floor. Every analysis after the planned runs used 17 hazards already seen; the forward protocol protects against leakage in time, not against choices made knowing these hazards. Cases are unweighted and from one country, so counts describe the sampled hospitals, not national incidence; the hospital sample and the style of narratives changed over 28 years, which the stable-panel replay checks only in part; and the public files appear once a year, so an operational monitor would need faster access to the data. Above all, the monitor was evaluated in hindsight only: early signals are not confirmed hazards, and whether it would work prospectively, and whether clinicians would act on its alerts, is untested.
+
+\section{Conclusion}
+
+Over 28 years of pediatric emergency visits, a monitor of triage narratives flagged 8 of 17 known product hazards before their first recall or paper (6 of 17 without two doubtful detections), where the planned code detector flagged 2, but neither pre-set rule supported it: the comparison with codes was inconclusive and the workload was 21 times the threshold. Post-hoc arms (learned ranking, smaller reading units, consolidation) brought 4 to 6 hazards into one or two alert groups a month, without statistical support. What decides usefulness needs clinicians: a blinded review of sampled alerts to measure precision, and a hazard list and reference dates rebuilt independently by pediatricians and toxicologists.
+
+\paragraph{Data, code and ethics.} The hazard expressions, the reference dates with their source documents, the decision rules and windows, the replay and analysis code with its package versions, and every analysis output are available at \repourl. NEISS public-use files are released by the CPSC without personal identifiers; this secondary analysis of public, de-identified data involved no contact with patients and no ethics review was required.
+
+\begin{credits}
+\subsubsection{\discintname}
+The authors have no competing interests to declare that are relevant to the content of this article.
+\end{credits}
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,25 @@
+detector,K,detector_flagged,burst_p_flagged,detector_only,burst_only,p_sign,p_min,boot_lo,boot_hi,p_holm
+"EARS C1, product codes",1,1,2,wheeled shoes,"hoverboards, trampoline parks",1.0,0.25,-0.23529411764705882,0.11764705882352942,1.0
+"EARS C1, product codes",2,3,3,wheeled shoes,trampoline parks,1.0,0.5,-0.1764705882352941,0.17647058823529413,1.0
+"EARS C1, product codes",5,6,3,"fidget spinners, wheeled shoes, hand sanitizer",,0.25,0.25,0.0,0.35294117647058826,1.0
+"EARS C2, product codes",1,2,2,wheeled shoes,trampoline parks,1.0,0.5,-0.17647058823529413,0.17647058823529413,1.0
+"EARS C2, product codes",2,4,3,"wheeled shoes, hand sanitizer, caster boards","trampoline parks, melatonin",1.0,0.0625,-0.17647058823529413,0.29411764705882354,1.0
+"EARS C2, product codes",5,6,3,"wheeled shoes, hand sanitizer, caster boards",,0.25,0.25,0.0,0.35294117647058826,1.0
+"EARS C3, product codes",1,1,2,melatonin,"hoverboards, trampoline parks",1.0,0.25,-0.23529411764705882,0.11764705882352942,1.0
+"EARS C3, product codes",2,1,3,,"hoverboards, trampoline parks",0.5,0.5,-0.29411764705882354,0.0,1.0
+"EARS C3, product codes",5,6,3,"magnet sets, wheeled shoes, hand sanitizer",,0.25,0.25,0.0,0.35294117647058826,1.0
+"CUSUM, product codes",1,2,2,electric scooters,trampoline parks,1.0,0.5,-0.17647058823529413,0.1764705882352941,1.0
+"CUSUM, product codes",2,2,3,electric scooters,"trampoline parks, melatonin",1.0,0.25,-0.23529411764705885,0.11764705882352942,1.0
+"CUSUM, product codes",5,5,3,"water beads, electric scooters, e-cigarettes",trampoline parks,0.625,0.125,-0.11764705882352941,0.3529411764705882,1.0
+"EARS C1, terms",1,2,2,melatonin,trampoline parks,1.0,0.5,-0.17647058823529413,0.1764705882352941,1.0
+"EARS C1, terms",2,2,3,,trampoline parks,1.0,1.0,-0.17647058823529413,0.0,1.0
+"EARS C1, terms",5,2,3,,trampoline parks,1.0,1.0,-0.17647058823529413,0.0,1.0
+"EARS C2, terms",1,2,2,,,1.0,1.0,0.0,0.0,1.0
+"EARS C2, terms",2,2,3,,melatonin,1.0,1.0,-0.17647058823529413,0.0,1.0
+"EARS C2, terms",5,2,3,,melatonin,1.0,1.0,-0.17647058823529413,0.0,1.0
+"EARS C3, terms",1,4,2,"electric scooters, melatonin",,0.5,0.5,0.0,0.29411764705882354,1.0
+"EARS C3, terms",2,4,3,electric scooters,,1.0,1.0,0.0,0.17647058823529413,1.0
+"EARS C3, terms",5,4,3,electric scooters,,1.0,1.0,0.0,0.17647058823529413,1.0
+"CUSUM, terms",1,2,2,electric scooters,trampoline parks,1.0,0.5,-0.17647058823529413,0.1764705882352941,1.0
+"CUSUM, terms",2,2,3,electric scooters,"trampoline parks, melatonin",1.0,0.25,-0.23529411764705885,0.11764705882352942,1.0
+"CUSUM, terms",5,3,3,electric scooters,melatonin,1.0,0.5,-0.1764705882352941,0.1764705882352941,1.0

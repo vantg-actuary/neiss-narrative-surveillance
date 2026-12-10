@@ -1,0 +1,169 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{bh1995}
+Benjamini, Y., Hochberg, Y.: {Controlling the False Discovery Rate: A Practical
+  and Powerful Approach to Multiple Testing}. Journal of the Royal Statistical
+  Society Series B: Statistical Methodology  \textbf{57}(1),  289--300 (1995).
+  \doi{10.1111/j.2517-6161.1995.tb02031.x}
+
+\bibitem{bhat2017}
+Bhat, S., Culotta, A.: {Identifying Leading Indicators of Product Recalls from
+  Online Reviews Using Positive Unlabeled Learning and Domain Adaptation}. In:
+  Proceedings of the International AAAI Conference on Web and Social Media.
+  vol.~11, pp. 480--483 (2017). \doi{10.1609/icwsm.v11i1.14919}
+
+\bibitem{breiman2001}
+Breiman, L.: {Random Forests}. Machine Learning  \textbf{45}(1),  5--32 (2001).
+  \doi{10.1023/A:1010933404324}
+
+\bibitem{burkom2015}
+Burkom, H., Elbert, Y., Piatko, C., Fink, C.: {A Term-based Approach to
+  Asyndromic Determination of Significant Case Clusters}. Online Journal of
+  Public Health Informatics  \textbf{7}(1) (2015).
+  \doi{10.5210/ojphi.v7i1.5675}
+
+\bibitem{mmwrscooter2000}
+{Centers for Disease Control and Prevention}: {Unpowered scooter-related
+  injuries--United States, 1998-2000}. MMWR. Morbidity and mortality weekly
+  report  \textbf{49}(49),  1108--10 (2000), pMID: 11917925
+
+\bibitem{mmwrpods2012}
+{Centers for Disease Control and Prevention}: {Health hazards associated with
+  laundry detergent pods--United States, May-June 2012}. MMWR. Morbidity and
+  mortality weekly report  \textbf{61}(41),  825--9 (2012), pMID: 23076090
+
+\bibitem{clopper1934}
+Clopper, C.J., Pearson, E.S.: {The use of confidence or fiducial limits
+  illustrated in the case of the binomial}. Biometrika  \textbf{26}(4),
+  404--413 (1934). \doi{10.1093/biomet/26.4.404}
+
+\bibitem{deerwester1990}
+Deerwester, S., Dumais, S.T., Furnas, G.W., Landauer, T.K., Harshman, R.:
+  {Indexing by latent semantic analysis}. Journal of the American Society for
+  Information Science  \textbf{41}(6),  391--407 (1990).
+  \doi{10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9}
+
+\bibitem{fricker2008}
+Fricker, R.D., Hegler, B.L., Dunfee, D.A.: {Comparing syndromic surveillance
+  detection methods: EARS' versus a CUSUM-based methodology}. Statistics in
+  Medicine  \textbf{27}(17),  3407--3429 (2008). \doi{10.1002/sim.3197}
+
+\bibitem{friedman2001}
+Friedman, J.H.: {Greedy function approximation: A gradient boosting machine}.
+  The Annals of Statistics  \textbf{29}(5),  1189--1232 (2001).
+  \doi{10.1214/aos/1013203451}
+
+\bibitem{frye1994}
+Frye, R.: {The National Electronic Injury Surveillance System (NEISS) and
+  Hazard Analysis}. In: Head and Neck Injuries in Sports, pp. 47--56. ASTM
+  International (1994). \doi{10.1520/stp12803s}
+
+\bibitem{goldberg2020}
+Goldberg, D., Zaman, N.: {Topic Modeling and Transfer Learning for Automated
+  Surveillance of Injury Reports in Consumer Product Reviews}. In: Proceedings
+  of the Annual Hawaii International Conference on System Sciences (2020).
+  \doi{10.24251/hicss.2020.127}
+
+\bibitem{gummin2017}
+Gummin, D.D., Mowry, J.B., Spyker, D.A., Brooks, D.E., Fraser, M.O., Banner,
+  W.: {2016 Annual Report of the American Association of Poison Control
+  Centers' National Poison Data System (NPDS): 34th Annual Report}. Clinical
+  Toxicology  \textbf{55}(10),  1072--1254 (2017).
+  \doi{10.1080/15563650.2017.1388087}
+
+\bibitem{hutwagner2003}
+Hutwagner, L., Thompson, W., Seeman, G.M., Treadwell, T.: {The bioterrorism
+  preparedness and response Early Aberration Reporting System (EARS)}. Journal
+  of Urban Health  \textbf{80}(S1),  i89--i96 (2003). \doi{10.1007/pl00022319}
+
+\bibitem{lall2014}
+Lall, R., Levin-Rector, A., Mathes, R., Weiss, D.: {Detecting Unanticipated
+  Increases in Emergency Department Chief Complaint Keywords}. Online Journal
+  of Public Health Informatics  \textbf{6}(1) (2014).
+  \doi{10.5210/ojphi.v6i1.5069}
+
+\bibitem{law2015}
+Law, R.K., Burkom, H., Bronstein, A., Schier, J.: {Assessment of National
+  Poison Data System Algorithms to identify Public Health Events}. Online
+  Journal of Public Health Informatics  \textbf{7}(1) (2015).
+  \doi{10.5210/ojphi.v7i1.5700}
+
+\bibitem{marucci2017}
+Marucci-Wellman, H.R., Corns, H.L., Lehto, M.R.: {Classifying injury narratives
+  of large administrative databases for surveillance--A practical approach
+  combining machine learning ensembles and human review}. Accident Analysis \&
+  Prevention  \textbf{98},  359--371 (2017). \doi{10.1016/j.aap.2016.10.014}
+
+\bibitem{mcnemar1947}
+McNemar, Q.: {Note on the Sampling Error of the Difference Between Correlated
+  Proportions or Percentages}. Psychometrika  \textbf{12}(2),  153--157 (1947).
+  \doi{10.1007/BF02295996}
+
+\bibitem{nanda2025}
+Nanda, G., Das, S., Vallmuur, K., Niven, C.: {Examining the Efficacy of Large
+  Language Models for Injury Surveillance}. In: Proceedings of the Human
+  Factors and Ergonomics Society Annual Meeting. vol.~69, pp. 1662--1664
+  (2025). \doi{10.1177/10711813251357913}
+
+\bibitem{nobles2022}
+Nobles, M., Lall, R., Mathes, R.W., Neill, D.B.: {Presyndromic surveillance for
+  improved detection of emerging public health threats}. Science Advances
+  \textbf{8}(44),  eabm4920 (2022). \doi{10.1126/sciadv.abm4920}
+
+\bibitem{omaki2023}
+Omaki, E., Shields, W., Rouhizadeh, M., Delgado-Barroso, P., Stefanos, R.,
+  Gielen, A.: {Understanding the circumstances of paediatric fall injuries: a
+  machine learning analysis of NEISS narratives}. Injury Prevention
+  \textbf{29}(5),  384--388 (2023). \doi{10.1136/ip-2023-044858}
+
+\bibitem{page1954}
+Page, E.S.: {Continuous inspection schemes}. Biometrika  \textbf{41}(1-2),
+  100--115 (1954). \doi{10.1093/biomet/41.1-2.100}
+
+\bibitem{pasman2024}
+Pasman, E.A., Khan, M.A., Kolasinski, N.T., Reeves, P.T.: {Water bead injuries
+  by children presenting to emergency departments 2013--2023: An expanding
+  issue}. Journal of Pediatric Gastroenterology and Nutrition  \textbf{79}(3),
+  752--757 (2024). \doi{10.1002/jpn3.12333}
+
+\bibitem{reimers2019}
+Reimers, N., Gurevych, I.: {Sentence-BERT: Sentence Embeddings using Siamese
+  BERT-Networks}. In: Proceedings of the 2019 Conference on Empirical Methods
+  in Natural Language Processing and the 9th International Joint Conference on
+  Natural Language Processing (EMNLP-IJCNLP). pp. 3980--3990 (2019).
+  \doi{10.18653/v1/D19-1410}
+
+\bibitem{sapkota2026}
+Sapkota, S.: {Detection Is Not Early Warning: Taxonomy-Aware Statistical
+  Surveillance of Emerging Themes in U.S. Consumer-Finance Complaint
+  Narratives, 2019--2023}. Research Square preprint, version 1 (2026).
+  \doi{10.21203/rs.3.rs-11029331/v1}
+
+\bibitem{walsh2014}
+Walsh, A., Hamby, T., Lowery St.~John, T.: {Identifying Clusters of Rare and
+  Novel Words in Emergency Department Chief Complaints}. Online Journal of
+  Public Health Informatics  \textbf{6}(1) (2014).
+  \doi{10.5210/ojphi.v6i1.5111}
+
+\bibitem{wang2020}
+Wang, W., Wei, F., Dong, L., Bao, H., Yang, N., Zhou, M.: {MiniLM: Deep
+  Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained
+  Transformers}. In: Advances in Neural Information Processing Systems.
+  vol.~33, pp. 5776--5788 (2020)
+
+\bibitem{won2024}
+Won, J.Y., Lee, Y.R., Cho, M.H., Kim, Y.T., Lee, J.H.: {Ascertaining injury
+  risk issues through big data analysis: text-mining based analysis of national
+  emergency response data}. Frontiers in Public Health  \textbf{12},  1326457
+  (2024). \doi{10.3389/fpubh.2024.1326457}
+
+\bibitem{xiao2024}
+Xiao, W., Cheng, P., Schwebel, D.C., Yang, L., Zhao, M., Zhao, S., Hu, G.:
+  {Development of an Internet-based Product-related Child Injury Textual Data
+  Platform (IPCITDP) in China}. Journal of Global Health  \textbf{14},  04174
+  (2024). \doi{10.7189/jogh.14.04174}
+
+\end{thebibliography}

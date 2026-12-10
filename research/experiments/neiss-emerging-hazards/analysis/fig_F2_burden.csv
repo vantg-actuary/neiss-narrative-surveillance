@@ -1,0 +1,76 @@
+arm,year,alert_groups
+Term burst detector (A1),2000,871
+Term burst detector (A1),2001,970
+Term burst detector (A1),2002,1192
+Term burst detector (A1),2003,1108
+Term burst detector (A1),2004,949
+Term burst detector (A1),2005,920
+Term burst detector (A1),2006,821
+Term burst detector (A1),2007,875
+Term burst detector (A1),2008,1097
+Term burst detector (A1),2009,1259
+Term burst detector (A1),2010,1047
+Term burst detector (A1),2011,969
+Term burst detector (A1),2012,811
+Term burst detector (A1),2013,719
+Term burst detector (A1),2014,829
+Term burst detector (A1),2015,1248
+Term burst detector (A1),2016,1075
+Term burst detector (A1),2017,1006
+Term burst detector (A1),2018,1433
+Term burst detector (A1),2019,1613
+Term burst detector (A1),2020,1514
+Term burst detector (A1),2021,1391
+Term burst detector (A1),2022,1124
+Term burst detector (A1),2023,755
+Term burst detector (A1),2024,790
+Naive term ratio (A3),2000,2020
+Naive term ratio (A3),2001,1908
+Naive term ratio (A3),2002,1926
+Naive term ratio (A3),2003,1770
+Naive term ratio (A3),2004,1911
+Naive term ratio (A3),2005,1844
+Naive term ratio (A3),2006,2019
+Naive term ratio (A3),2007,2024
+Naive term ratio (A3),2008,2270
+Naive term ratio (A3),2009,2072
+Naive term ratio (A3),2010,2078
+Naive term ratio (A3),2011,2102
+Naive term ratio (A3),2012,1821
+Naive term ratio (A3),2013,1849
+Naive term ratio (A3),2014,2040
+Naive term ratio (A3),2015,2175
+Naive term ratio (A3),2016,2056
+Naive term ratio (A3),2017,2078
+Naive term ratio (A3),2018,2289
+Naive term ratio (A3),2019,2269
+Naive term ratio (A3),2020,1887
+Naive term ratio (A3),2021,1792
+Naive term ratio (A3),2022,1969
+Naive term ratio (A3),2023,1693
+Naive term ratio (A3),2024,1930
+Product-code detector (A2),2000,34
+Product-code detector (A2),2001,21
+Product-code detector (A2),2002,11
+Product-code detector (A2),2003,28
+Product-code detector (A2),2004,14
+Product-code detector (A2),2005,10
+Product-code detector (A2),2006,15
+Product-code detector (A2),2007,7
+Product-code detector (A2),2008,5
+Product-code detector (A2),2009,13
+Product-code detector (A2),2010,17
+Product-code detector (A2),2011,5
+Product-code detector (A2),2012,8
+Product-code detector (A2),2013,3
+Product-code detector (A2),2014,4
+Product-code detector (A2),2015,3
+Product-code detector (A2),2016,8
+Product-code detector (A2),2017,10
+Product-code detector (A2),2018,8
+Product-code detector (A2),2019,13
+Product-code detector (A2),2020,33
+Product-code detector (A2),2021,24
+Product-code detector (A2),2022,5
+Product-code detector (A2),2023,1
+Product-code detector (A2),2024,2

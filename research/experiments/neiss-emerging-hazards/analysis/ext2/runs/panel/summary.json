@@ -1,0 +1,17 @@
+{
+ "n_hazards": 17,
+ "n_detected_any": 14,
+ "n_detected_before": 9,
+ "n_detected_12m": 5,
+ "recall_before": 0.5294,
+ "recall_12m": 0.2941,
+ "median_lead_months": 31.0,
+ "alerts_total": 59854,
+ "alert_groups_total": 22209,
+ "alerts_per_year": 2386.21,
+ "alert_groups_per_year": 885.41,
+ "first_evaluated_month": "1999-12",
+ "last_month": "2024-12",
+ "n_units": 435702,
+ "seconds": 59.6
+}

@@ -1,0 +1,316 @@
+{
+ "when": "2026-10-12T20:07:00-05:00",
+ "results_sha": "f8ae3c955e88520322cf402d21f3b5444b0a8092edfde69fa30a54fe7b40282f",
+ "spec_sha": "a9cad03150380d066d348f0021e232b9af0f81f781ce6592a4e4b8d149b796c5",
+ "claims": {
+  "C0": {
+   "verdict": "supports",
+   "rows": 1,
+   "supports": 1,
+   "against": 0,
+   "needed": 1,
+   "status": "exploratory"
+  },
+  "C1": {
+   "verdict": "undetermined",
+   "rows": 1,
+   "supports": 0,
+   "against": 0,
+   "needed": 1,
+   "status": "exploratory"
+  },
+  "C2": {
+   "verdict": "inconclusive",
+   "rows": 1,
+   "supports": 0,
+   "against": 0,
+   "needed": 1,
+   "status": "exploratory"
+  },
+  "C3": {
+   "verdict": "inconclusive",
+   "rows": 1,
+   "supports": 0,
+   "against": 0,
+   "needed": 1,
+   "status": "exploratory",
+   "moot": true
+  },
+  "C4": {
+   "verdict": "undetermined",
+   "rows": 1,
+   "supports": 0,
+   "against": 0,
+   "needed": 1,
+   "status": "exploratory",
+   "moot": true
+  }
+ },
+ "results": [
+  {
+   "claim": "C0",
+   "data": "D0",
+   "design": "two-sample",
+   "test": "none",
+   "interval": "t",
+   "level": 0.95,
+   "metric": "test/recall_before",
+   "n": 1,
+   "failed": 0,
+   "n_against": 1,
+   "failed_against": 0,
+   "mean": 1.0,
+   "std": null,
+   "mean_against": 0.25,
+   "std_against": null,
+   "diff": 0.75,
+   "gain": 0.75,
+   "lo": null,
+   "hi": null,
+   "p": null,
+   "g": null,
+   "se": null,
+   "df": null,
+   "notes": [],
+   "seeds": [
+    "s0"
+   ],
+   "seeds_against": [
+    "s0"
+   ],
+   "superiority": 1.0,
+   "runs": [
+    "E1-A1-D0-s0",
+    "E1-B0-D0-s0"
+   ],
+   "flags": [
+    "analysis.json departs from the plan (design two-sample replicates over seeds, claims.csv says the unit is datasets)"
+   ],
+   "p_adj": null,
+   "in_family": false,
+   "lo_adj": null,
+   "hi_adj": null,
+   "family_tests": 1,
+   "verdict": "supports",
+   "status": "exploratory",
+   "why_exploratory": [
+    "analysis.json departs from the plan (design two-sample replicates over seeds, claims.csv says the unit is datasets)",
+    "the plan does not make it a main claim (premise)",
+    "its analysis was amended after the lock"
+   ]
+  },
+  {
+   "claim": "C1",
+   "data": "D1",
+   "design": "two-sample",
+   "test": "none",
+   "interval": "t",
+   "level": 0.95,
+   "metric": "test/recall_12m",
+   "n": 1,
+   "failed": 0,
+   "n_against": 1,
+   "failed_against": 0,
+   "mean": 0.2941,
+   "std": null,
+   "mean_against": 0.5,
+   "std_against": null,
+   "diff": -0.20590000000000003,
+   "gain": -0.20590000000000003,
+   "lo": null,
+   "hi": null,
+   "p": null,
+   "g": null,
+   "se": null,
+   "df": null,
+   "notes": [
+    "the rule needs a value that does not exist (an interval or p value needs 2 or more runs per arm)"
+   ],
+   "seeds": [
+    "s0"
+   ],
+   "seeds_against": [
+    "s0"
+   ],
+   "superiority": 0.0,
+   "runs": [
+    "E2-A1-D1-s0",
+    "E2-B0-D1-s0"
+   ],
+   "flags": [
+    "analysis.json departs from the plan (design two-sample replicates over seeds, claims.csv says the unit is datasets)"
+   ],
+   "p_adj": null,
+   "in_family": true,
+   "lo_adj": null,
+   "hi_adj": null,
+   "family_tests": 2,
+   "verdict": "undetermined",
+   "status": "exploratory",
+   "why_exploratory": [
+    "analysis.json departs from the plan (design two-sample replicates over seeds, claims.csv says the unit is datasets)",
+    "its analysis was amended after the lock"
+   ]
+  },
+  {
+   "claim": "C2",
+   "data": "D1",
+   "design": "examples",
+   "test": "mcnemar",
+   "interval": "bootstrap",
+   "level": 0.95,
+   "metric": "test/n_detected_before",
+   "n": 17,
+   "n_against": 17,
+   "failed": 0,
+   "failed_against": 0,
+   "mean": 0.47058823529411764,
+   "std": null,
+   "mean_against": 0.11764705882352941,
+   "std_against": null,
+   "diff": 0.35294117647058826,
+   "gain": 0.35294117647058826,
+   "lo": 0.17647058823529413,
+   "hi": 0.5882352941176471,
+   "p": 0.03125,
+   "g": null,
+   "se": 0.11947115300935235,
+   "df": 16,
+   "notes": [
+    "McNemar's exact test: 6 example(s) only A1 gets right, 0 only A2"
+   ],
+   "runs": [
+    "E2-A1-D1-s0",
+    "E2-A2-D1-s0"
+   ],
+   "discordant": [
+    6,
+    0
+   ],
+   "flags": [
+    "analysis.json departs from the plan (design examples replicates over examples, claims.csv says the unit is datasets)"
+   ],
+   "p_adj": 0.03125,
+   "in_family": true,
+   "lo_adj": 0.057503552034271266,
+   "hi_adj": 0.6483788009069053,
+   "family_tests": 2,
+   "detectable": 0.4003831289834083,
+   "verdict": "inconclusive",
+   "status": "exploratory",
+   "why_exploratory": [
+    "analysis.json departs from the plan (design examples replicates over examples, claims.csv says the unit is datasets)",
+    "its analysis was amended after the lock"
+   ]
+  },
+  {
+   "claim": "C3",
+   "data": "D1",
+   "design": "two-sample",
+   "test": "none",
+   "interval": "t",
+   "level": 0.95,
+   "metric": "test/alert_groups_per_year",
+   "n": 1,
+   "failed": 0,
+   "n_against": 1,
+   "failed_against": 0,
+   "mean": 1055.64,
+   "std": null,
+   "mean_against": 1585.28,
+   "std_against": null,
+   "diff": -529.6399999999999,
+   "gain": 529.6399999999999,
+   "lo": null,
+   "hi": null,
+   "p": null,
+   "g": null,
+   "se": null,
+   "df": null,
+   "notes": [
+    "no main claim was supported, so there is no gain for this claim to explain or delimit: its verdict is moot and is reported as such"
+   ],
+   "seeds": [
+    "s0"
+   ],
+   "seeds_against": [
+    "s0"
+   ],
+   "superiority": 1.0,
+   "runs": [
+    "E2-A1-D1-s0",
+    "E3-A5-D1-s0"
+   ],
+   "flags": [
+    "analysis.json departs from the plan (design two-sample replicates over seeds, claims.csv says the unit is datasets)"
+   ],
+   "p_adj": null,
+   "in_family": false,
+   "lo_adj": null,
+   "hi_adj": null,
+   "family_tests": 1,
+   "verdict": "inconclusive",
+   "status": "exploratory",
+   "why_exploratory": [
+    "analysis.json departs from the plan (design two-sample replicates over seeds, claims.csv says the unit is datasets)",
+    "the plan does not make it a main claim (mechanism)",
+    "its analysis was amended after the lock"
+   ]
+  },
+  {
+   "claim": "C4",
+   "data": "D2",
+   "design": "two-sample",
+   "test": "none",
+   "interval": "t",
+   "level": 0.95,
+   "metric": "test/recall_before",
+   "n": 1,
+   "failed": 0,
+   "n_against": 1,
+   "failed_against": 0,
+   "mean": 0.3529,
+   "std": null,
+   "mean_against": 0.25,
+   "std_against": null,
+   "diff": 0.10289999999999999,
+   "gain": 0.10289999999999999,
+   "lo": null,
+   "hi": null,
+   "p": null,
+   "g": null,
+   "se": null,
+   "df": null,
+   "notes": [
+    "the rule needs a value that does not exist (an interval or p value needs 2 or more runs per arm)",
+    "no main claim was supported, so there is no gain for this claim to explain or delimit: its verdict is moot and is reported as such"
+   ],
+   "seeds": [
+    "s0"
+   ],
+   "seeds_against": [
+    "s0"
+   ],
+   "superiority": 1.0,
+   "runs": [
+    "E4-A1-D2-s0",
+    "E4-B0-D2-s0"
+   ],
+   "flags": [
+    "analysis.json departs from the plan (design two-sample replicates over seeds, claims.csv says the unit is datasets)"
+   ],
+   "p_adj": null,
+   "in_family": false,
+   "lo_adj": null,
+   "hi_adj": null,
+   "family_tests": 1,
+   "verdict": "undetermined",
+   "status": "exploratory",
+   "why_exploratory": [
+    "analysis.json departs from the plan (design two-sample replicates over seeds, claims.csv says the unit is datasets)",
+    "the plan does not make it a main claim (scope)",
+    "its analysis was amended after the lock"
+   ]
+  }
+ ]
+}

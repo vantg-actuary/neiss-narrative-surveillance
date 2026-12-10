@@ -1,0 +1,18 @@
+hazard,name,cases,median_age_years,pct_under5,pct_male,pct_admitted,top_diagnosis_code
+H01,water beads,460,3.0,72.8,58.0,7.8,41
+H02,high-powered magnet sets,399,6.0,39.8,56.6,29.1,41
+H03,hoverboards,4474,9.0,6.5,50.0,5.9,57
+H04,fidget spinners,110,7.0,30.0,65.5,10.9,41
+H05,laundry detergent pods,907,2.0,89.6,53.3,10.3,68
+H06,trampoline parks,5015,9.0,23.4,53.8,6.3,57
+H07,wheeled shoes (Heelys),208,10.0,2.4,51.4,5.8,57
+H09,electric scooters,1952,11.0,4.6,66.2,7.8,57
+H10,e-cigarettes and liquid nicotine,307,2.0,78.2,58.3,10.7,68
+H11,cannabis edibles,230,3.0,76.5,46.5,48.3,68
+H12,melatonin ingestion,877,2.0,97.4,55.6,7.8,68
+H14,gel blasters,14,9.5,21.4,57.1,0.0,71
+H15,hand sanitizer ingestion,315,2.0,78.1,50.8,7.6,68
+H17,electric bicycles,594,13.0,6.4,76.8,8.9,57
+H18,drones,47,7.0,31.9,72.3,6.4,59
+H19,caster boards (RipStik),21,12.0,0.0,76.2,14.3,57
+H20,inclined infant sleepers,3,0.2,100.0,66.7,0.0,62

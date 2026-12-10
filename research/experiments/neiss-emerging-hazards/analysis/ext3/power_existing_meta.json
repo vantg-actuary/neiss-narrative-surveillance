@@ -1,0 +1,9 @@
+{
+ "terms": 200,
+ "pool_terms": 45288,
+ "starts": 20,
+ "replicates": 20,
+ "skipped_pairs_lambda_zero": 79,
+ "simulations": 392100,
+ "seconds": 544.9
+}

@@ -1,0 +1,870 @@
+{
+ "nobles2022": {
+  "doi": "10.1126/sciadv.abm4920",
+  "title": "Presyndromic surveillance for improved detection of emerging public health threats",
+  "container": "Science Advances",
+  "authors": [
+   [
+    "Nobles",
+    "Mallory"
+   ],
+   [
+    "Lall",
+    "Ramona"
+   ],
+   [
+    "Mathes",
+    "Robert W."
+   ],
+   [
+    "Neill",
+    "Daniel B."
+   ]
+  ],
+  "year": 2022,
+  "volume": "8",
+  "issue": "44",
+  "page": "eabm4920",
+  "type": "journal-article",
+  "publisher": "American Association for the Advancement of Science (AAAS)",
+  "found": true
+ },
+ "lall2014": {
+  "doi": "10.5210/ojphi.v6i1.5069",
+  "title": "Detecting Unanticipated Increases in Emergency Department Chief Complaint Keywords",
+  "container": "Online Journal of Public Health Informatics",
+  "authors": [
+   [
+    "Lall",
+    "Ramona"
+   ],
+   [
+    "Levin-Rector",
+    "Alison"
+   ],
+   [
+    "Mathes",
+    "Robert"
+   ],
+   [
+    "Weiss",
+    "Don"
+   ]
+  ],
+  "year": 2014,
+  "volume": "6",
+  "issue": "1",
+  "page": null,
+  "type": "journal-article",
+  "publisher": "University of Illinois Libraries",
+  "found": true
+ },
+ "walsh2014": {
+  "doi": "10.5210/ojphi.v6i1.5111",
+  "title": "Identifying Clusters of Rare and Novel Words in Emergency Department Chief Complaints",
+  "container": "Online Journal of Public Health Informatics",
+  "authors": [
+   [
+    "Walsh",
+    "Andrew"
+   ],
+   [
+    "Hamby",
+    "Teresa"
+   ],
+   [
+    "Lowery St. John",
+    "Tonya"
+   ]
+  ],
+  "year": 2014,
+  "volume": "6",
+  "issue": "1",
+  "page": null,
+  "type": "journal-article",
+  "publisher": "University of Illinois Libraries",
+  "found": true
+ },
+ "burkom2015": {
+  "doi": "10.5210/ojphi.v7i1.5675",
+  "title": "A Term-based Approach to Asyndromic Determination of Significant Case Clusters",
+  "container": "Online Journal of Public Health Informatics",
+  "authors": [
+   [
+    "Burkom",
+    "Howard"
+   ],
+   [
+    "Elbert",
+    "Yevgeniy"
+   ],
+   [
+    "Piatko",
+    "Christine"
+   ],
+   [
+    "Fink",
+    "Clay"
+   ]
+  ],
+  "year": 2015,
+  "volume": "7",
+  "issue": "1",
+  "page": null,
+  "type": "journal-article",
+  "publisher": "University of Illinois Libraries",
+  "found": true
+ },
+ "won2024": {
+  "doi": "10.3389/fpubh.2024.1326457",
+  "title": "Ascertaining injury risk issues through big data analysis: text-mining based analysis of national emergency response data",
+  "container": "Frontiers in Public Health",
+  "authors": [
+   [
+    "Won",
+    "Jin-Young"
+   ],
+   [
+    "Lee",
+    "Yu-Rim"
+   ],
+   [
+    "Cho",
+    "Myeong-Heum"
+   ],
+   [
+    "Kim",
+    "Yun-Tae"
+   ],
+   [
+    "Lee",
+    "Ji-Hyang"
+   ]
+  ],
+  "year": 2024,
+  "volume": "12",
+  "issue": null,
+  "page": "1326457",
+  "type": "journal-article",
+  "publisher": "Frontiers Media SA",
+  "found": true
+ },
+ "bhat2017": {
+  "doi": "10.1609/icwsm.v11i1.14919",
+  "title": "Identifying Leading Indicators of Product Recalls from Online Reviews Using Positive Unlabeled Learning and Domain Adaptation",
+  "container": "Proceedings of the International AAAI Conference on Web and Social Media",
+  "authors": [
+   [
+    "Bhat",
+    "Shreesh"
+   ],
+   [
+    "Culotta",
+    "Aron"
+   ]
+  ],
+  "year": 2017,
+  "volume": "11",
+  "issue": "1",
+  "page": "480-483",
+  "type": "journal-article",
+  "publisher": "Association for the Advancement of Artificial Intelligence (AAAI)",
+  "found": true
+ },
+ "sapkota2026": {
+  "doi": "10.21203/rs.3.rs-11029331/v1",
+  "title": "Detection Is Not Early Warning: Taxonomy-Aware Statistical Surveillance of Emerging Themes in U.S. Consumer-Finance Complaint Narratives, 2019\u20132023",
+  "container": "",
+  "authors": [
+   [
+    "sapkota",
+    "Sujan"
+   ]
+  ],
+  "year": 2026,
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "type": "posted-content",
+  "publisher": "Springer Science and Business Media LLC",
+  "found": true
+ },
+ "xiao2024": {
+  "doi": "10.7189/jogh.14.04174",
+  "title": "Development of an Internet-based Product-related Child Injury Textual Data Platform (IPCITDP) in China",
+  "container": "Journal of Global Health",
+  "authors": [
+   [
+    "Xiao",
+    "Wangxin"
+   ],
+   [
+    "Cheng",
+    "Peixia"
+   ],
+   [
+    "Schwebel",
+    "David C"
+   ],
+   [
+    "Yang",
+    "Lei"
+   ],
+   [
+    "Zhao",
+    "Min"
+   ],
+   [
+    "Zhao",
+    "Shuying"
+   ],
+   [
+    "Hu",
+    "Guoqing"
+   ]
+  ],
+  "year": 2024,
+  "volume": "14",
+  "issue": null,
+  "page": "04174",
+  "type": "journal-article",
+  "publisher": "International Society of Global Health",
+  "found": true
+ },
+ "omaki2023": {
+  "doi": "10.1136/ip-2023-044858",
+  "title": "Understanding the circumstances of paediatric fall injuries: a machine learning analysis of NEISS narratives",
+  "container": "Injury Prevention",
+  "authors": [
+   [
+    "Omaki",
+    "Elise"
+   ],
+   [
+    "Shields",
+    "Wendy"
+   ],
+   [
+    "Rouhizadeh",
+    "Masoud"
+   ],
+   [
+    "Delgado-Barroso",
+    "Pamela"
+   ],
+   [
+    "Stefanos",
+    "Ruth"
+   ],
+   [
+    "Gielen",
+    "Andrea"
+   ]
+  ],
+  "year": 2023,
+  "volume": "29",
+  "issue": "5",
+  "page": "384-388",
+  "type": "journal-article",
+  "publisher": "BMJ",
+  "found": true
+ },
+ "pasman2024": {
+  "doi": "10.1002/jpn3.12333",
+  "title": "Water bead injuries by children presenting to emergency departments 2013\u22122023: An expanding issue",
+  "container": "Journal of Pediatric Gastroenterology and Nutrition",
+  "authors": [
+   [
+    "Pasman",
+    "Eric A."
+   ],
+   [
+    "Khan",
+    "Muhammad A."
+   ],
+   [
+    "Kolasinski",
+    "Nathan T."
+   ],
+   [
+    "Reeves",
+    "Patrick T."
+   ]
+  ],
+  "year": 2024,
+  "volume": "79",
+  "issue": "3",
+  "page": "752-757",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "found": true
+ },
+ "nanda2025": {
+  "doi": "10.1177/10711813251357913",
+  "title": "Examining the Efficacy of Large Language Models for Injury Surveillance",
+  "container": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+  "authors": [
+   [
+    "Nanda",
+    "Gaurav"
+   ],
+   [
+    "Das",
+    "Souvik"
+   ],
+   [
+    "Vallmuur",
+    "Kirsten"
+   ],
+   [
+    "Niven",
+    "Catherine"
+   ]
+  ],
+  "year": 2025,
+  "volume": "69",
+  "issue": "1",
+  "page": "1662-1664",
+  "type": "journal-article",
+  "publisher": "SAGE Publications",
+  "found": true
+ },
+ "marucci2017": {
+  "doi": "10.1016/j.aap.2016.10.014",
+  "title": "Classifying injury narratives of large administrative databases for surveillance\u2014A practical approach combining machine learning ensembles and human review",
+  "container": "Accident Analysis &amp; Prevention",
+  "authors": [
+   [
+    "Marucci-Wellman",
+    "Helen R."
+   ],
+   [
+    "Corns",
+    "Helen L."
+   ],
+   [
+    "Lehto",
+    "Mark R."
+   ]
+  ],
+  "year": 2017,
+  "volume": "98",
+  "issue": null,
+  "page": "359-371",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "found": true
+ },
+ "law2015": {
+  "doi": "10.5210/ojphi.v7i1.5700",
+  "title": "Assessment of National Poison Data System Algorithms to identify Public Health Events",
+  "container": "Online Journal of Public Health Informatics",
+  "authors": [
+   [
+    "Law",
+    "Royal K."
+   ],
+   [
+    "Burkom",
+    "Howard"
+   ],
+   [
+    "Bronstein",
+    "Alvin"
+   ],
+   [
+    "Schier",
+    "Josh"
+   ]
+  ],
+  "year": 2015,
+  "volume": "7",
+  "issue": "1",
+  "page": null,
+  "type": "journal-article",
+  "publisher": "University of Illinois Libraries",
+  "found": true
+ },
+ "frye1994": {
+  "doi": "10.1520/stp12803s",
+  "title": "The National Electronic Injury Surveillance System (NEISS) and Hazard Analysis",
+  "container": "Head and Neck Injuries in Sports",
+  "authors": [
+   [
+    "Frye",
+    "RE"
+   ]
+  ],
+  "year": 1994,
+  "volume": null,
+  "issue": null,
+  "page": "47-56",
+  "type": "book-chapter",
+  "publisher": "ASTM International100 Barr Harbor Drive, PO Box C700, West Conshohocken, PA 19428-2959",
+  "found": true
+ },
+ "bh1995": {
+  "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+  "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+  "container": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "authors": [
+   [
+    "Benjamini",
+    "Yoav"
+   ],
+   [
+    "Hochberg",
+    "Yosef"
+   ]
+  ],
+  "year": 1995,
+  "volume": "57",
+  "issue": "1",
+  "page": "289-300",
+  "type": "journal-article",
+  "publisher": "Oxford University Press (OUP)",
+  "found": true
+ },
+ "clopper1934": {
+  "doi": "10.1093/biomet/26.4.404",
+  "title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL",
+  "container": "Biometrika",
+  "authors": [
+   [
+    "CLOPPER",
+    "C. J."
+   ],
+   [
+    "PEARSON",
+    "E. S."
+   ]
+  ],
+  "year": 1934,
+  "volume": "26",
+  "issue": "4",
+  "page": "404-413",
+  "type": "journal-article",
+  "publisher": "Oxford University Press (OUP)",
+  "found": true
+ },
+ "mcnemar1947": {
+  "doi": "10.1007/BF02295996",
+  "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+  "container": "Psychometrika",
+  "authors": [
+   [
+    "McNemar",
+    "Quinn"
+   ]
+  ],
+  "year": 1947,
+  "volume": "12",
+  "issue": "2",
+  "page": "153-157",
+  "type": "journal-article",
+  "publisher": "Cambridge University Press (CUP)",
+  "found": true
+ },
+ "kleinberg2002": {
+  "doi": "10.1145/775047.775061",
+  "title": "Bursty and hierarchical structure in streams",
+  "container": "Proceedings of the eighth ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "authors": [
+   [
+    "Kleinberg",
+    "Jon"
+   ]
+  ],
+  "year": 2002,
+  "volume": null,
+  "issue": null,
+  "page": "91-101",
+  "type": "proceedings-article",
+  "publisher": "ACM",
+  "found": true
+ },
+ "pierce2017": {
+  "doi": "10.1007/s40264-016-0491-0",
+  "title": "Evaluation of Facebook and Twitter Monitoring to Detect Safety Signals for Medical Products: An Analysis of Recent FDA Safety Alerts",
+  "container": "Drug Safety",
+  "authors": [
+   [
+    "Pierce",
+    "Carrie E."
+   ],
+   [
+    "Bouri",
+    "Khaled"
+   ],
+   [
+    "Pamer",
+    "Carol"
+   ],
+   [
+    "Proestel",
+    "Scott"
+   ],
+   [
+    "Rodriguez",
+    "Harold W."
+   ],
+   [
+    "Van Le",
+    "Hoa"
+   ],
+   [
+    "Freifeld",
+    "Clark C."
+   ],
+   [
+    "Brownstein",
+    "John S."
+   ],
+   [
+    "Walderhaug",
+    "Mark"
+   ],
+   [
+    "Edwards",
+    "I. Ralph"
+   ],
+   [
+    "Dasgupta",
+    "Nabarun"
+   ]
+  ],
+  "year": 2017,
+  "volume": "40",
+  "issue": "4",
+  "page": "317-331",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "found": true
+ },
+ "nobles2019": {
+  "doi": "10.5210/ojphi.v11i1.9764",
+  "title": "Multidimensional Semantic Scan for Pre-Syndromic Disease Surveillance",
+  "container": "Online Journal of Public Health Informatics",
+  "authors": [
+   [
+    "Nobles",
+    "Mallory"
+   ],
+   [
+    "Neill",
+    "Daniel B."
+   ],
+   [
+    "Lall",
+    "Ramona"
+   ],
+   [
+    "Mathes",
+    "Robert"
+   ]
+  ],
+  "year": 2019,
+  "volume": "11",
+  "issue": "1",
+  "page": null,
+  "type": "journal-article",
+  "publisher": "University of Illinois Libraries",
+  "found": true
+ },
+ "goldberg2020": {
+  "doi": "10.24251/hicss.2020.127",
+  "title": "Topic Modeling and Transfer Learning for Automated Surveillance of Injury Reports in Consumer Product Reviews",
+  "container": "Proceedings of the Annual Hawaii International Conference on System Sciences",
+  "authors": [
+   [
+    "Goldberg",
+    "David"
+   ],
+   [
+    "Zaman",
+    "Nohel"
+   ]
+  ],
+  "year": 2020,
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "type": "proceedings-article",
+  "publisher": "Hawaii International Conference on System Sciences",
+  "found": true
+ },
+ "reimers2019": {
+  "doi": "10.18653/v1/D19-1410",
+  "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+  "container": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+  "authors": [
+   [
+    "Reimers",
+    "Nils"
+   ],
+   [
+    "Gurevych",
+    "Iryna"
+   ]
+  ],
+  "year": 2019,
+  "volume": null,
+  "issue": null,
+  "page": "3980-3990",
+  "type": "proceedings-article",
+  "publisher": "Association for Computational Linguistics",
+  "found": true
+ },
+ "friedman2001": {
+  "doi": "10.1214/aos/1013203451",
+  "title": "Greedy function approximation: A gradient boosting machine.",
+  "container": "The Annals of Statistics",
+  "authors": [
+   [
+    "Friedman",
+    "Jerome H."
+   ]
+  ],
+  "year": 2001,
+  "volume": "29",
+  "issue": "5",
+  "page": "1189-1232",
+  "type": "journal-article",
+  "publisher": "Institute of Mathematical Statistics",
+  "found": true
+ },
+ "breiman2001": {
+  "doi": "10.1023/A:1010933404324",
+  "title": "Random Forests",
+  "container": "Machine Learning",
+  "authors": [
+   [
+    "Breiman",
+    "Leo"
+   ]
+  ],
+  "year": 2001,
+  "volume": "45",
+  "issue": "1",
+  "page": "5-32",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "found": true
+ },
+ "deerwester1990": {
+  "doi": "10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9",
+  "title": "Indexing by latent semantic analysis",
+  "container": "Journal of the American Society for Information Science",
+  "authors": [
+   [
+    "Deerwester",
+    "Scott"
+   ],
+   [
+    "Dumais",
+    "Susan T."
+   ],
+   [
+    "Furnas",
+    "George W."
+   ],
+   [
+    "Landauer",
+    "Thomas K."
+   ],
+   [
+    "Harshman",
+    "Richard"
+   ]
+  ],
+  "year": 1990,
+  "volume": "41",
+  "issue": "6",
+  "page": "391-407",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "found": true
+ },
+ "hutwagner2003": {
+  "doi": "10.1007/pl00022319",
+  "title": "The bioterrorism preparedness and response Early Aberration Reporting System (EARS)",
+  "container": "Journal of Urban Health",
+  "authors": [
+   [
+    "Hutwagner",
+    "Lori"
+   ],
+   [
+    "Thompson",
+    "William"
+   ],
+   [
+    "Seeman",
+    "G. Matthew"
+   ],
+   [
+    "Treadwell",
+    "Tracee"
+   ]
+  ],
+  "year": 2003,
+  "volume": "80",
+  "issue": "S1",
+  "page": "i89-i96",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "found": true
+ },
+ "fricker2008": {
+  "doi": "10.1002/sim.3197",
+  "title": "Comparing syndromic surveillance detection methods: EARS' <i>versus</i> a CUSUM\u2010based methodology",
+  "container": "Statistics in Medicine",
+  "authors": [
+   [
+    "Fricker",
+    "Ronald D."
+   ],
+   [
+    "Hegler",
+    "Benjamin L."
+   ],
+   [
+    "Dunfee",
+    "David A."
+   ]
+  ],
+  "year": 2008,
+  "volume": "27",
+  "issue": "17",
+  "page": "3407-3429",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "found": true
+ },
+ "page1954": {
+  "doi": "10.1093/biomet/41.1-2.100",
+  "title": "CONTINUOUS INSPECTION SCHEMES",
+  "container": "Biometrika",
+  "authors": [
+   [
+    "PAGE",
+    "E. S."
+   ]
+  ],
+  "year": 1954,
+  "volume": "41",
+  "issue": "1-2",
+  "page": "100-115",
+  "type": "journal-article",
+  "publisher": "Oxford University Press (OUP)",
+  "found": true
+ },
+ "gummin2017": {
+  "doi": "10.1080/15563650.2017.1388087",
+  "title": "2016 Annual Report of the American Association of Poison Control Centers\u2019 National Poison Data System (NPDS): 34th Annual Report",
+  "container": "Clinical Toxicology",
+  "authors": [
+   [
+    "Gummin",
+    "David D."
+   ],
+   [
+    "Mowry",
+    "James B."
+   ],
+   [
+    "Spyker",
+    "Daniel A."
+   ],
+   [
+    "Brooks",
+    "Daniel E."
+   ],
+   [
+    "Fraser",
+    "Michael O."
+   ],
+   [
+    "Banner",
+    "William"
+   ]
+  ],
+  "year": 2017,
+  "volume": "55",
+  "issue": "10",
+  "page": "1072-1254",
+  "type": "journal-article",
+  "publisher": "Informa UK Limited",
+  "found": true
+ },
+ "wang2020": {
+  "doi": "10.48550/arXiv.2002.10957",
+  "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+  "container": "arXiv preprint",
+  "authors": [
+   [
+    "Wang",
+    "Wenhui"
+   ],
+   [
+    "Wei",
+    "Furu"
+   ],
+   [
+    "Dong",
+    "Li"
+   ],
+   [
+    "Bao",
+    "Hangbo"
+   ],
+   [
+    "Yang",
+    "Nan"
+   ],
+   [
+    "Zhou",
+    "Ming"
+   ]
+  ],
+  "year": 2020,
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "type": "preprint",
+  "publisher": "arXiv",
+  "found": true
+ },
+ "mmwrscooter2000": {
+  "pmid": "11917925",
+  "title": "Unpowered scooter-related injuries--United States, 1998-2000.",
+  "container": "MMWR. Morbidity and mortality weekly report",
+  "authors": [
+   [
+    "Centers for Disease Control and Prevention (CDC)",
+    ""
+   ]
+  ],
+  "year": "2000",
+  "volume": "49",
+  "issue": "49",
+  "page": "1108-10",
+  "found": true
+ },
+ "mmwrpods2012": {
+  "pmid": "23076090",
+  "title": "Health hazards associated with laundry detergent pods - United States, May-June 2012.",
+  "container": "MMWR. Morbidity and mortality weekly report",
+  "authors": [
+   [
+    "Centers for Disease Control and Prevention (CDC)",
+    ""
+   ]
+  ],
+  "year": "2012",
+  "volume": "61",
+  "issue": "41",
+  "page": "825-9",
+  "found": true
+ }
+}

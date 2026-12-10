@@ -1,0 +1,5 @@
+variant,n_hazards,terms,codes,terms_only,codes_only,terms_only_hazards,codes_only_hazards,p_sign,p_min
+planned,17,8,2,6,0,"magnet sets, fidget spinners, laundry pods, trampoline parks, melatonin, drones",,0.03125,0.03125
+"A (H02, H09 removed)",15,6,1,5,0,"fidget spinners, laundry pods, trampoline parks, melatonin, drones",,0.0625,0.0625
+"B (H02, H09 not flagged by text)",17,6,2,5,1,"fidget spinners, laundry pods, trampoline parks, melatonin, drones",electric scooters,0.21875,0.03125
+C (next matched alert),17,8,1,7,0,"magnet sets, fidget spinners, laundry pods, trampoline parks, electric scooters, melatonin, drones",,0.015625,0.015625

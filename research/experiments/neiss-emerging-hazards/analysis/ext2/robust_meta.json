@@ -1,0 +1,28 @@
+{
+ "X1 repro": {
+  "first_model_year": 2002,
+  "years_with_model": 23,
+  "average_precision_weighted": 0.33,
+  "max_abs_diff_to_X1_scores": 0.0
+ },
+ "P (no H08, H13 in training)": {
+  "first_model_year": 2015,
+  "years_with_model": 10,
+  "average_precision_weighted": 0.265
+ },
+ "S1 shallow": {
+  "first_model_year": 2002,
+  "years_with_model": 23,
+  "average_precision_weighted": 0.329
+ },
+ "S2 deep": {
+  "first_model_year": 2002,
+  "years_with_model": 23,
+  "average_precision_weighted": 0.307
+ },
+ "S3 unweighted": {
+  "first_model_year": 2002,
+  "years_with_model": 23,
+  "average_precision_weighted": 0.356
+ }
+}

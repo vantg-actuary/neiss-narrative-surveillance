@@ -1,0 +1,7 @@
+monitor,any,flagged,flagged_lo,flagged_hi,m12,median_lead,groups_per_year,flagged_ingestion and poisoning,flagged_ride-on and fall,flagged_other
+all ages (planned),15,8,0.23,0.72,5,31.1,1055.6,3,3,2
+band under 5,12,6,0.14,0.62,3,12.4,591.1,3,2,1
+band 5 to 12,12,7,0.18,0.67,5,13.1,623.0,1,4,2
+band 13 to 17,9,2,0.01,0.36,1,18.6,488.6,0,2,0
+union of the three bands,14,9,0.28,0.77,6,13.1,1702.8,3,4,2
+stable hospital panel (50 hospitals),14,9,0.28,0.77,5,31.0,885.4,4,3,2

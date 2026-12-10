@@ -1,0 +1,7 @@
+{
+ "test/recall_12m": 0.5,
+ "test/recall_before": 0.25,
+ "test/alert_groups_per_year": 10,
+ "test/alert_groups_per_year_against": 50,
+ "test/n_detected_before": 3
+}

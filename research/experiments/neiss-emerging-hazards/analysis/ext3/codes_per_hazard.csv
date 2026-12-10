@@ -1,0 +1,171 @@
+detector,rule,hazard,lead,flagged
+"EARS C1, product codes",planned,H01,34.526938239159,True
+"EARS C1, product codes",planned,H02,-70.13797634691196,False
+"EARS C1, product codes",planned,H03,3.1865965834428382,True
+"EARS C1, product codes",planned,H04,6.83311432325887,True
+"EARS C1, product codes",planned,H05,-12.3850197109067,False
+"EARS C1, product codes",planned,H06,184.0670170827858,True
+"EARS C1, product codes",planned,H07,50.9526938239159,True
+"EARS C1, product codes",planned,H09,13.107752956636006,True
+"EARS C1, product codes",planned,H10,-3.9093298291721417,False
+"EARS C1, product codes",planned,H11,-72.96320630749014,False
+"EARS C1, product codes",planned,H12,60.019710906701704,True
+"EARS C1, product codes",planned,H14,-34.69119579500657,False
+"EARS C1, product codes",planned,H15,40.07884362680683,True
+"EARS C1, product codes",planned,H17,-56.40604467805519,False
+"EARS C1, product codes",planned,H18,,False
+"EARS C1, product codes",planned,H19,,False
+"EARS C1, product codes",planned,H20,,False
+"EARS C1, product codes",strict,H01,-94.44809461235216,False
+"EARS C1, product codes",strict,H02,,False
+"EARS C1, product codes",strict,H03,-29.829172141918527,False
+"EARS C1, product codes",strict,H04,,False
+"EARS C1, product codes",strict,H05,-19.349540078843624,False
+"EARS C1, product codes",strict,H06,-31.898817345597895,False
+"EARS C1, product codes",strict,H07,-83.96846254927726,False
+"EARS C1, product codes",strict,H09,13.107752956636006,True
+"EARS C1, product codes",strict,H10,-3.9093298291721417,False
+"EARS C1, product codes",strict,H11,,False
+"EARS C1, product codes",strict,H12,-44.940867279894874,False
+"EARS C1, product codes",strict,H14,,False
+"EARS C1, product codes",strict,H15,-87.91064388961892,False
+"EARS C1, product codes",strict,H17,-236.39947437582128,False
+"EARS C1, product codes",strict,H18,,False
+"EARS C1, product codes",strict,H19,,False
+"EARS C1, product codes",strict,H20,,False
+"EARS C2, product codes",planned,H01,34.526938239159,True
+"EARS C2, product codes",planned,H02,-84.13272010512483,False
+"EARS C2, product codes",planned,H03,3.1865965834428382,True
+"EARS C2, product codes",planned,H04,5.814717477003942,True
+"EARS C2, product codes",planned,H05,-12.3850197109067,False
+"EARS C2, product codes",planned,H06,52.069645203679364,True
+"EARS C2, product codes",planned,H07,60.019710906701704,True
+"EARS C2, product codes",planned,H09,13.107752956636006,True
+"EARS C2, product codes",planned,H10,-3.9093298291721417,False
+"EARS C2, product codes",planned,H11,-72.96320630749014,False
+"EARS C2, product codes",planned,H12,40.04599211563732,True
+"EARS C2, product codes",planned,H14,-59.72404730617608,False
+"EARS C2, product codes",planned,H15,38.07490144546649,True
+"EARS C2, product codes",planned,H17,-130.42049934296978,False
+"EARS C2, product codes",planned,H18,-11.990801576872535,False
+"EARS C2, product codes",planned,H19,52.03679369250985,True
+"EARS C2, product codes",planned,H20,,False
+"EARS C2, product codes",strict,H01,-122.3718791064389,False
+"EARS C2, product codes",strict,H02,-84.13272010512483,False
+"EARS C2, product codes",strict,H03,-29.829172141918527,False
+"EARS C2, product codes",strict,H04,,False
+"EARS C2, product codes",strict,H05,-21.353482260183966,False
+"EARS C2, product codes",strict,H06,-31.898817345597895,False
+"EARS C2, product codes",strict,H07,35.019710906701704,True
+"EARS C2, product codes",strict,H09,13.107752956636006,True
+"EARS C2, product codes",strict,H10,-3.9093298291721417,False
+"EARS C2, product codes",strict,H11,,False
+"EARS C2, product codes",strict,H12,40.04599211563732,True
+"EARS C2, product codes",strict,H14,,False
+"EARS C2, product codes",strict,H15,-87.91064388961892,False
+"EARS C2, product codes",strict,H17,-215.44021024967148,False
+"EARS C2, product codes",strict,H18,-11.990801576872535,False
+"EARS C2, product codes",strict,H19,,False
+"EARS C2, product codes",strict,H20,,False
+"EARS C3, product codes",planned,H01,34.526938239159,True
+"EARS C3, product codes",planned,H02,0.8869908015768725,True
+"EARS C3, product codes",planned,H03,5.157687253613666,True
+"EARS C3, product codes",planned,H04,-7.194480946123521,False
+"EARS C3, product codes",planned,H05,-10.38107752956636,False
+"EARS C3, product codes",planned,H06,75.06570302233902,True
+"EARS C3, product codes",planned,H07,60.019710906701704,True
+"EARS C3, product codes",planned,H09,13.107752956636006,True
+"EARS C3, product codes",planned,H10,128.0880420499343,True
+"EARS C3, product codes",planned,H11,-72.96320630749014,False
+"EARS C3, product codes",planned,H12,85.0197109067017,True
+"EARS C3, product codes",planned,H14,-59.72404730617608,False
+"EARS C3, product codes",planned,H15,78.05519053876478,True
+"EARS C3, product codes",planned,H17,-10.413929040735873,False
+"EARS C3, product codes",planned,H18,16.064388961892245,True
+"EARS C3, product codes",planned,H19,52.03679369250985,True
+"EARS C3, product codes",planned,H20,,False
+"EARS C3, product codes",strict,H01,-122.3718791064389,False
+"EARS C3, product codes",strict,H02,-84.13272010512483,False
+"EARS C3, product codes",strict,H03,-17.83837056504599,False
+"EARS C3, product codes",strict,H04,,False
+"EARS C3, product codes",strict,H05,-21.353482260183966,False
+"EARS C3, product codes",strict,H06,1.0512483574244416,True
+"EARS C3, product codes",strict,H07,35.019710906701704,True
+"EARS C3, product codes",strict,H09,13.107752956636006,True
+"EARS C3, product codes",strict,H10,-3.9093298291721417,False
+"EARS C3, product codes",strict,H11,-134.98685939553218,False
+"EARS C3, product codes",strict,H12,-33.93561103810775,False
+"EARS C3, product codes",strict,H14,,False
+"EARS C3, product codes",strict,H15,-87.91064388961892,False
+"EARS C3, product codes",strict,H17,-215.44021024967148,False
+"EARS C3, product codes",strict,H18,,False
+"EARS C3, product codes",strict,H19,,False
+"EARS C3, product codes",strict,H20,,False
+"CUSUM, product codes",planned,H01,6.570302233902759,True
+"CUSUM, product codes",planned,H02,-110.11826544021025,False
+"CUSUM, product codes",planned,H03,7.194480946123521,True
+"CUSUM, product codes",planned,H04,,False
+"CUSUM, product codes",planned,H05,-12.3850197109067,False
+"CUSUM, product codes",planned,H06,2.0696452036793693,True
+"CUSUM, product codes",planned,H07,18.988173455978973,True
+"CUSUM, product codes",planned,H09,12.089356110381077,True
+"CUSUM, product codes",planned,H10,41.06438896189225,True
+"CUSUM, product codes",planned,H11,-40.99868593955322,False
+"CUSUM, product codes",planned,H12,38.042049934296976,True
+"CUSUM, product codes",planned,H14,,False
+"CUSUM, product codes",planned,H15,-58.93561103810775,False
+"CUSUM, product codes",planned,H17,-202.3981603153745,False
+"CUSUM, product codes",planned,H18,-60.972404730617605,False
+"CUSUM, product codes",planned,H19,,False
+"CUSUM, product codes",planned,H20,,False
+"CUSUM, product codes",strict,H01,-56.4388961892247,False
+"CUSUM, product codes",strict,H02,-110.11826544021025,False
+"CUSUM, product codes",strict,H03,7.194480946123521,True
+"CUSUM, product codes",strict,H04,,False
+"CUSUM, product codes",strict,H05,-21.353482260183966,False
+"CUSUM, product codes",strict,H06,2.0696452036793693,True
+"CUSUM, product codes",strict,H07,-50.98554533508541,False
+"CUSUM, product codes",strict,H09,12.089356110381077,True
+"CUSUM, product codes",strict,H10,-67.90407358738501,False
+"CUSUM, product codes",strict,H11,-134.98685939553218,False
+"CUSUM, product codes",strict,H12,38.042049934296976,True
+"CUSUM, product codes",strict,H14,,False
+"CUSUM, product codes",strict,H15,-58.93561103810775,False
+"CUSUM, product codes",strict,H17,-241.4257555847569,False
+"CUSUM, product codes",strict,H18,,False
+"CUSUM, product codes",strict,H19,,False
+"CUSUM, product codes",strict,H20,,False
+"burst, product codes",planned,H01,,False
+"burst, product codes",planned,H02,,False
+"burst, product codes",planned,H03,6.176084099868594,True
+"burst, product codes",planned,H04,,False
+"burst, product codes",planned,H05,-30.321944809461232,False
+"burst, product codes",planned,H06,,False
+"burst, product codes",planned,H07,,False
+"burst, product codes",planned,H09,8.081471747700395,True
+"burst, product codes",planned,H10,,False
+"burst, product codes",planned,H11,,False
+"burst, product codes",planned,H12,,False
+"burst, product codes",planned,H14,,False
+"burst, product codes",planned,H15,,False
+"burst, product codes",planned,H17,-216.4257555847569,False
+"burst, product codes",planned,H18,,False
+"burst, product codes",planned,H19,,False
+"burst, product codes",planned,H20,,False
+"burst, product codes",strict,H01,,False
+"burst, product codes",strict,H02,,False
+"burst, product codes",strict,H03,6.176084099868594,True
+"burst, product codes",strict,H04,,False
+"burst, product codes",strict,H05,-30.321944809461232,False
+"burst, product codes",strict,H06,,False
+"burst, product codes",strict,H07,,False
+"burst, product codes",strict,H09,8.081471747700395,True
+"burst, product codes",strict,H10,,False
+"burst, product codes",strict,H11,,False
+"burst, product codes",strict,H12,,False
+"burst, product codes",strict,H14,,False
+"burst, product codes",strict,H15,,False
+"burst, product codes",strict,H17,-216.4257555847569,False
+"burst, product codes",strict,H18,,False
+"burst, product codes",strict,H19,,False
+"burst, product codes",strict,H20,,False

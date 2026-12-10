@@ -1,0 +1,18 @@
+hazard,name,reference_date,first_alert,first_alert_unit,lead_months,detected_any,detected_before,detected_12m
+H01,water beads,2012-12-17,,,,False,False,False
+H02,high-powered magnet sets,2010-05-27,2020-07-31,MAGNETIC,-122.1,True,False,False
+H03,hoverboards,2016-07-06,2016-01-31,HOVER,5.2,True,True,False
+H04,fidget spinners,2018-01-24,2018-01-31,SPINNER,-0.2,True,False,False
+H05,laundry detergent pods,2012-10-19,,,,False,False,False
+H06,trampoline parks,2016-09-01,2013-12-31,TRAMPOLINE PARK,32.0,True,True,True
+H07,wheeled shoes (Heelys),2006-05-01,2008-09-30,ROLLER SHOES,-29.0,True,False,False
+H09,electric scooters,2004-09-02,2016-06-30,ELECTRIC SCOOTER,-141.9,True,False,False
+H10,e-cigarettes and liquid nicotine,2014-02-01,2019-10-31,VAPE,-68.9,True,False,False
+H11,cannabis edibles,2013-07-01,2023-04-30,GUMMIES,-117.9,True,False,False
+H12,melatonin ingestion,2019-09-01,,,,False,False,False
+H14,gel blasters,2019-06-09,,,,False,False,False
+H15,hand sanitizer ingestion,2007-02-01,,,,False,False,False
+H17,electric bicycles,2002-09-17,2021-05-31,ELECTRIC BIKE,-224.4,True,False,False
+H18,drones,2019-11-01,,,,False,False,False
+H19,caster boards (RipStik),2011-01-01,,,,False,False,False
+H20,inclined infant sleepers,2013-01-08,,,,False,False,False

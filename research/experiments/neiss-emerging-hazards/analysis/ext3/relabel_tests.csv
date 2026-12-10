@@ -1,0 +1,10 @@
+arm,K,gb,p_value,gb_only,p_only,p,p_min,p_holm
+a current,1,2,2,melatonin,trampoline parks,1.0,0.5,1.0
+a current,2,5,3,"fidget spinners, drones",,0.5,0.5,1.0
+a current,5,6,3,"fidget spinners, electric scooters, drones",,0.25,0.25,1.0
+b top-term labels,1,1,1,fidget spinners,trampoline parks,1.0,0.5,1.0
+b top-term labels,2,3,1,"hoverboards, fidget spinners, drones",trampoline parks,0.625,0.125,1.0
+b top-term labels,5,4,2,"fidget spinners, melatonin, drones",trampoline parks,0.625,0.125,1.0
+c split groups of 50+,1,4,2,"fidget spinners, melatonin",,0.5,0.5,1.0
+c split groups of 50+,2,6,3,"fidget spinners, electric scooters, drones",,0.25,0.25,1.0
+c split groups of 50+,5,6,3,"fidget spinners, electric scooters, drones",,0.25,0.25,1.0

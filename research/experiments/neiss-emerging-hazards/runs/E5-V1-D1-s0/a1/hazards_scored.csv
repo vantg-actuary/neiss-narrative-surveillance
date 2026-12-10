@@ -1,0 +1,18 @@
+hazard,name,reference_date,first_alert,first_alert_unit,lead_months,detected_any,detected_before,detected_12m
+H01,water beads,2012-12-17,2020-05-31,WATER BEADS,-89.4,True,False,False
+H02,high-powered magnet sets,2010-05-27,2007-01-31,MAGNETIC BALL,39.8,True,True,True
+H03,hoverboards,2016-07-06,2015-12-31,HOVER,6.2,True,True,False
+H04,fidget spinners,2018-01-24,2017-05-31,FIDGET,7.8,True,True,False
+H05,laundry detergent pods,2012-10-19,2012-07-31,DETERGENT PACKET,2.6,True,True,False
+H06,trampoline parks,2016-09-01,2013-12-31,TRAMPOLINE TRAMPOLINE,32.0,True,True,True
+H07,wheeled shoes (Heelys),2006-05-01,2006-09-30,WHEELIE SHOES,-5.0,True,False,False
+H09,electric scooters,2004-09-02,2001-12-31,ELECTRIC SCOOTER,32.1,True,True,True
+H10,e-cigarettes and liquid nicotine,2014-02-01,2014-08-31,CIGARETTE FLUID,-6.9,True,False,False
+H11,cannabis edibles,2013-07-01,2020-08-31,EDIBLE,-86.0,True,False,False
+H12,melatonin ingestion,2019-09-01,2011-11-30,MELATONIN,93.0,True,True,True
+H14,gel blasters,2019-06-09,2023-08-31,BLASTER,-50.7,True,False,False
+H15,hand sanitizer ingestion,2007-02-01,2007-10-31,SANITIZER,-8.9,True,False,False
+H17,electric bicycles,2002-09-17,2020-06-30,ELECTRIC BIKE,-213.4,True,False,False
+H18,drones,2019-11-01,2017-01-31,DRONE,33.0,True,True,True
+H19,caster boards (RipStik),2011-01-01,,,,False,False,False
+H20,inclined infant sleepers,2013-01-08,,,,False,False,False

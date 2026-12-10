@@ -1,0 +1,15 @@
+{
+ "test/n_hazards": 17,
+ "test/n_detected_any": 14,
+ "test/n_detected_before": 9,
+ "test/n_detected_12m": 5,
+ "test/recall_before": 0.5294,
+ "test/recall_12m": 0.2941,
+ "test/median_lead_months": 31.0,
+ "test/alerts_total": 59854,
+ "test/alert_groups_total": 22209,
+ "test/alerts_per_year": 2386.21,
+ "test/alert_groups_per_year": 885.41,
+ "test/n_units": 435702,
+ "test/seconds": 59.6
+}

@@ -1,0 +1,36 @@
+variant,K,flagged,m12
+X1 repro,1,2,1
+X1 repro,2,5,3
+X1 repro,3,5,3
+X1 repro,5,6,3
+X1 repro,10,6,3
+X1 repro,20,7,4
+X1 repro,50,8,5
+"P (no H08, H13 in training)",1,3,2
+"P (no H08, H13 in training)",2,4,2
+"P (no H08, H13 in training)",3,5,3
+"P (no H08, H13 in training)",5,5,3
+"P (no H08, H13 in training)",10,5,3
+"P (no H08, H13 in training)",20,7,3
+"P (no H08, H13 in training)",50,8,5
+S1 shallow,1,2,1
+S1 shallow,2,5,3
+S1 shallow,3,6,3
+S1 shallow,5,6,3
+S1 shallow,10,7,4
+S1 shallow,20,7,4
+S1 shallow,50,8,5
+S2 deep,1,3,1
+S2 deep,2,5,2
+S2 deep,3,6,3
+S2 deep,5,6,3
+S2 deep,10,6,3
+S2 deep,20,7,4
+S2 deep,50,8,5
+S3 unweighted,1,3,2
+S3 unweighted,2,5,3
+S3 unweighted,3,5,3
+S3 unweighted,5,6,3
+S3 unweighted,10,7,4
+S3 unweighted,20,7,4
+S3 unweighted,50,7,5

@@ -1,0 +1,11 @@
+encoder,tau,topics,flagged_all_read,x5_topics,x5_flagged
+transformer,0.5,26,0,26,0
+transformer,0.6,75,0,75,0
+transformer,0.7,402,1,402,1
+transformer,0.8,2534,5,2534,5
+transformer,0.9,14880,8,14880,8
+lsa,0.5,167,0,167,0
+lsa,0.6,736,0,736,0
+lsa,0.7,3819,1,3819,1
+lsa,0.8,11602,4,11602,4
+lsa,0.9,21485,7,21485,7

@@ -1,0 +1,2 @@
+hazard,name,reference_date,first_alert,first_alert_unit,lead_months,detected_any,detected_before,detected_12m
+H08,lightweight kick scooters,2000-12-15,1999-12-31,HIS SCOOTER,11.5,True,True,False

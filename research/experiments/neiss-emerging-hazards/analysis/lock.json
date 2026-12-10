@@ -1,0 +1,141 @@
+{
+ "sha": "a9cad03150380d066d348f0021e232b9af0f81f781ce6592a4e4b8d149b796c5",
+ "when": "2026-10-12T20:07:00-05:00",
+ "results_sha": "f8ae3c955e88520322cf402d21f3b5444b0a8092edfde69fa30a54fe7b40282f",
+ "amendments": [
+  {
+   "when": "2026-10-12T20:07:00-05:00",
+   "why": "C2 per-example file changed to hazards_binary.csv, a 0/1 copy of hazards_scored.csv, because the tool needs numeric scores; rule_text of C0, C1, C3, C4 restored to the unchanged text of claims.csv (a transcription note had been appended). No threshold, metric, arm or test changed.",
+   "after_verdicts": false,
+   "changed": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ]
+  }
+ ],
+ "first": "2026-10-12T20:06:46-05:00",
+ "spec": {
+  "alpha": 0.05,
+  "family": [
+   "C1",
+   "C2"
+  ],
+  "proportion_scale": {},
+  "decimals": {
+   "test/alert_groups_per_year": 1,
+   "test/recall_12m": 2,
+   "test/recall_before": 2,
+   "*": 2
+  },
+  "claims": [
+   {
+    "id": "C0",
+    "kind": "premise",
+    "experiment": "E1",
+    "metric": "test/recall_before",
+    "arm": "A1",
+    "against": "B0",
+    "data": [
+     "D0"
+    ],
+    "design": "two-sample",
+    "test": "none",
+    "interval": "t",
+    "level": 0.95,
+    "direction": "higher",
+    "supports": "gain > 0",
+    "against_rule": "gain < 0",
+    "failures": null,
+    "rule_text": "detected_before = 1 supports; detected_any = 0 counts against and stops the study until the pipeline is debugged; an alert after the reference date is inconclusive and is investigated before E2"
+   },
+   {
+    "id": "C1",
+    "kind": "main",
+    "experiment": "E2",
+    "metric": "test/recall_12m",
+    "arm": "A1",
+    "against": "B0",
+    "data": [
+     "D1"
+    ],
+    "design": "two-sample",
+    "test": "none",
+    "interval": "t",
+    "level": 0.95,
+    "direction": "higher",
+    "supports": "gain >= 0",
+    "against_rule": "gain < 0 and hi < 0",
+    "failures": null,
+    "rule_text": "recall_12m >= 0.50 with alert_groups_per_year <= 10 supports; fewer than 3 hazards detected before reference or alert_groups_per_year > 50 counts against; anything between is inconclusive and reported as such"
+   },
+   {
+    "id": "C2",
+    "kind": "main",
+    "experiment": "E2",
+    "metric": "test/n_detected_before",
+    "arm": "A1",
+    "against": "A2",
+    "data": [
+     "D1"
+    ],
+    "design": "examples",
+    "test": "mcnemar",
+    "interval": "bootstrap",
+    "level": 0.95,
+    "direction": "higher",
+    "supports": "gain * n >= 4 and p <= 0.025",
+    "against_rule": "gain <= 0",
+    "failures": null,
+    "rule_text": "difference >= 4 hazards with exact two-sided sign test p <= 0.025 supports; difference <= 0 counts against; between is inconclusive",
+    "per_example": {
+     "file": "hazards_binary.csv",
+     "id": "hazard",
+     "score": "detected_before"
+    }
+   },
+   {
+    "id": "C3",
+    "kind": "mechanism",
+    "experiment": "E3",
+    "metric": "test/alert_groups_per_year",
+    "arm": "A1",
+    "against": "A5",
+    "data": [
+     "D1"
+    ],
+    "design": "two-sample",
+    "test": "none",
+    "interval": "t",
+    "level": 0.95,
+    "direction": "lower",
+    "supports": "gain >= mean",
+    "against_rule": "gain < (1.2 - 1) * mean",
+    "failures": null,
+    "rule_text": "A5 or A6 burden at least 2 times the A1 burden with A1 losing at most 1 detected hazard supports; burden ratio below 1.2 counts against; between is inconclusive"
+   },
+   {
+    "id": "C4",
+    "kind": "scope",
+    "experiment": "E4",
+    "metric": "test/recall_before",
+    "arm": "A1",
+    "against": "B0",
+    "data": [
+     "D2"
+    ],
+    "design": "two-sample",
+    "test": "none",
+    "interval": "t",
+    "level": 0.95,
+    "direction": "higher",
+    "supports": "gain >= 0",
+    "against_rule": "gain < 0 and hi < 0",
+    "failures": null,
+    "rule_text": "recall_before >= 0.25 supports; fewer than 2 hazards counts against; between is inconclusive"
+   }
+  ]
+ }
+}

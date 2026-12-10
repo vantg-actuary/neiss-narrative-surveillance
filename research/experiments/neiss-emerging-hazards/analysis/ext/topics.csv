@@ -1,0 +1,13 @@
+encoder,tau,topics,new_topics_per_year,flagged_before,hazards
+none (every alert group read),,26479,1055.6,8,17
+lexical (same top term),,22307,889.3,8,17
+transformer,0.5,26,1.0,0,17
+transformer,0.6,75,3.0,0,17
+transformer,0.7,402,16.0,1,17
+transformer,0.8,2534,101.0,5,17
+transformer,0.9,14880,593.2,8,17
+lsa 1997-1999,0.5,167,6.7,0,17
+lsa 1997-1999,0.6,736,29.3,0,17
+lsa 1997-1999,0.7,3819,152.3,1,17
+lsa 1997-1999,0.8,11602,462.5,4,17
+lsa 1997-1999,0.9,21485,856.5,7,17

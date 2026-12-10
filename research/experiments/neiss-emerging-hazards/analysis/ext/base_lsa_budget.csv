@@ -1,0 +1,36 @@
+features,ranking,groups_per_month,flagged_before,flagged_12m,hazards
+base_lsa,p value,1,2,1,17
+base_lsa,p value,2,3,2,17
+base_lsa,p value,3,3,2,17
+base_lsa,p value,5,3,2,17
+base_lsa,p value,10,4,2,17
+base_lsa,p value,20,6,2,17
+base_lsa,p value,50,7,4,17
+base_lsa,hospitals,1,1,0,17
+base_lsa,hospitals,2,2,1,17
+base_lsa,hospitals,3,2,1,17
+base_lsa,hospitals,5,2,1,17
+base_lsa,hospitals,10,3,1,17
+base_lsa,hospitals,20,6,3,17
+base_lsa,hospitals,50,7,4,17
+base_lsa,forward gbm,1,3,1,17
+base_lsa,forward gbm,2,4,2,17
+base_lsa,forward gbm,3,5,2,17
+base_lsa,forward gbm,5,6,3,17
+base_lsa,forward gbm,10,7,4,17
+base_lsa,forward gbm,20,7,4,17
+base_lsa,forward gbm,50,8,5,17
+base_lsa,forward logit,1,2,1,17
+base_lsa,forward logit,2,3,2,17
+base_lsa,forward logit,3,4,2,17
+base_lsa,forward logit,5,5,3,17
+base_lsa,forward logit,10,6,3,17
+base_lsa,forward logit,20,6,3,17
+base_lsa,forward logit,50,8,5,17
+base_lsa,loho gbm,1,4,1,17
+base_lsa,loho gbm,2,4,1,17
+base_lsa,loho gbm,3,4,1,17
+base_lsa,loho gbm,5,5,2,17
+base_lsa,loho gbm,10,7,3,17
+base_lsa,loho gbm,20,8,5,17
+base_lsa,loho gbm,50,8,5,17
